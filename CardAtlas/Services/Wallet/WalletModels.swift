@@ -69,8 +69,36 @@ struct WalletAccessStatus: Sendable, Equatable {
     let route: WalletAccessRoute
     let isSimulated: Bool
 
+    var hasHotdogSignatureMismatch: Bool {
+        let lower = hotdogStatus.lowercased()
+        return lower.contains("doesn't recognize this app's signature")
+            || lower.contains("application-identifier")
+            || lower.contains("bundle id")
+    }
+
+    var hasHotdogConnectionFailure: Bool {
+        let lower = hotdogStatus.lowercased()
+        return lower.hasPrefix("connection failed")
+            || lower.hasPrefix("connection lost")
+            || lower.contains("connection failed:")
+            || lower.contains("connection lost:")
+            || hasHotdogSignatureMismatch
+    }
+
+    var isHotdogReady: Bool {
+        hotdogCarrierState == 2 && !hasHotdogConnectionFailure
+    }
+
     var isReady: Bool {
-        isSimulated || directAccess || worseQueryAvailable || hotdogCarrierState == 2
+        if isSimulated || directAccess { return true }
+        switch route {
+        case .worseQueryOnly:
+            return worseQueryAvailable
+        case .preferHotdog:
+            return isHotdogReady || worseQueryAvailable
+        case .auto:
+            return worseQueryAvailable || isHotdogReady
+        }
     }
 
     var carrierDescription: String {
@@ -86,8 +114,20 @@ struct WalletAccessStatus: Sendable, Equatable {
     var summary: String {
         if isSimulated { return String(localized: "wallet.status.summary_simulated") }
         if directAccess { return String(localized: "wallet.status.summary_direct") }
+        if route != .preferHotdog && worseQueryAvailable {
+            return String(localized: "wallet.status.summary_worse_query")
+        }
+        if route == .preferHotdog && isHotdogReady {
+            return String(localized: "wallet.status.summary_hotdog")
+        }
+        if route != .worseQueryOnly && hasHotdogSignatureMismatch && !worseQueryAvailable {
+            return String(localized: "wallet.status.summary_hotdog_signature")
+        }
+        if route != .worseQueryOnly && hasHotdogConnectionFailure && !worseQueryAvailable {
+            return String(localized: "wallet.status.summary_hotdog_failed")
+        }
         if worseQueryAvailable { return String(localized: "wallet.status.summary_worse_query") }
-        if hotdogCarrierState == 2 { return String(localized: "wallet.status.summary_hotdog") }
+        if route != .worseQueryOnly && isHotdogReady { return String(localized: "wallet.status.summary_hotdog") }
         return String(localized: "wallet.status.summary_not_ready")
     }
 

@@ -19223,6 +19223,142 @@
         }
       }
     },
+    "wallet.status.failed_short" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Failed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失敗"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실패"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失败"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "失敗"
+          }
+        }
+      }
+    },
+    "wallet.status.hotdog_failed_hint" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The Siri Shortcuts service refused or dropped the connection. Check the access log or restart your iPhone and retry."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siri ショートカットサービスへの接続が拒否または切断されました。ログを確認するか iPhone を再起動してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siri 단축어 서비스 연결이 거부되거나 끊어졌습니다. 로그를 확인하거나 iPhone을 재시동하세요."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siri 快捷指令服务拒连或已断开，请查看访问日志，或重启 iPhone 后重试。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siri 捷徑服務拒連或已中斷，請查看存取日誌，或重新啟動 iPhone 後重試。"
+          }
+        }
+      }
+    },
+    "wallet.status.hotdog_signature_hint" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Re-sign with CFBundleIdentifier matching your profile's application-identifier (without the Team ID prefix), then retry."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "プロファイルの application-identifier（Team ID を除く）と CFBundleIdentifier を一致させて再署名してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "프로파일의 application-identifier(Team ID 제외)와 CFBundleIdentifier가 일치하도록 다시 서명하세요."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重签时请将 CFBundleIdentifier 改为与描述文件 application-identifier（去掉 Team ID 前缀）完全一致。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重簽時請將 CFBundleIdentifier 改為與描述檔 application-identifier（去掉 Team ID 前綴）完全一致。"
+          }
+        }
+      }
+    },
+    "wallet.status.signature_mismatch_short" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID mismatch"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID 不一致"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID 불일치"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID 不匹配"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ID 不相符"
+          }
+        }
+      }
+    },
     "wallet.status.simulated_banner" : {
       "localizations" : {
         "en" : {
@@ -19321,6 +19457,74 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "hotd0g 준비됨"
+          }
+        }
+      }
+    },
+    "wallet.status.summary_hotdog_failed" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g connection failed"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g 接続失敗"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g 연결 실패"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g 连接失败"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g 連線失敗"
+          }
+        }
+      }
+    },
+    "wallet.status.summary_hotdog_signature" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g signature mismatch"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g 署名 ID 不一致"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g 서명 ID 불일치"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g 签名 ID 不匹配"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hotd0g 簽名 ID 不相符"
           }
         }
       }

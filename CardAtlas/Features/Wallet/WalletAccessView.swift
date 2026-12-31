@@ -23,7 +23,7 @@ struct WalletAccessView: View {
     }
 
     var body: some View {
-        SettingsPageScrollContainer {
+        SettingsPageScrollContainer(bottomPadding: 112) {
             statusHeroCard
             routeSection
             storageAndLogsSection
@@ -66,25 +66,40 @@ struct WalletAccessView: View {
     // MARK: - Status Hero Card (matches AboutHeroCard & SettingsView local stats)
 
     private var statusHeroCard: some View {
-        let tint: Color = isReady ? .green : .orange
+        let hasFailure = !isReady && status?.hasHotdogConnectionFailure == true
+        let tint: Color = isReady ? .green : (hasFailure ? .red : .orange)
+        let heroSubtitle: String = {
+            if !isReady, let status {
+                if status.hasHotdogSignatureMismatch {
+                    return String(localized: "wallet.status.hotdog_signature_hint")
+                }
+                if status.hasHotdogConnectionFailure {
+                    return String(localized: "wallet.status.hotdog_failed_hint")
+                }
+            }
+            return status?.carrierDescription ?? ""
+        }()
 
         return VStack(spacing: 0) {
             VStack(spacing: 10) {
                 SettingsIconWell(
-                    systemImage: isReady ? "checkmark.shield.fill" : "exclamationmark.shield.fill",
+                    systemImage: isReady ? "checkmark.shield.fill" : (hasFailure ? "xmark.shield.fill" : "exclamationmark.shield.fill"),
                     tint: tint,
                     size: 56
                 )
                 .contentTransition(.symbolEffect(.replace))
 
-                VStack(spacing: 3) {
+                VStack(spacing: 4) {
                     Text(status?.summary ?? String(localized: "wallet.status.checking"))
                         .font(.title3.weight(.bold))
                         .foregroundStyle(Theme.textPrimary)
+                        .multilineTextAlignment(.center)
 
-                    Text(status?.carrierDescription ?? "")
+                    Text(heroSubtitle)
                         .font(.footnote)
-                        .foregroundStyle(Theme.textSecondary)
+                        .foregroundStyle(hasFailure ? tint : Theme.textSecondary)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
 
                 HStack(spacing: 8) {
@@ -220,8 +235,8 @@ struct WalletAccessView: View {
             SettingsDivider()
 
             SettingsRowContent(
-                icon: "info.circle",
-                iconTint: .indigo,
+                icon: status?.hasHotdogConnectionFailure == true ? "exclamationmark.triangle.fill" : "info.circle",
+                iconTint: status?.hasHotdogConnectionFailure == true ? .red : .indigo,
                 title: String(localized: "wallet.access.hotdog_status"),
                 subtitle: status?.hotdogStatus ?? String(localized: "wallet.status.checking")
             )
@@ -380,6 +395,12 @@ struct WalletAccessView: View {
         guard let status else { return "…" }
         if status.isSimulated { return "Mock" }
         if status.directAccess { return "Direct" }
+        if status.hasHotdogSignatureMismatch {
+            return String(localized: "wallet.status.signature_mismatch_short")
+        }
+        if status.hasHotdogConnectionFailure {
+            return String(localized: "wallet.status.failed_short")
+        }
         switch status.hotdogCarrierState {
         case 2: return String(localized: "wallet.status.carrier_ready")
         case 1: return String(localized: "wallet.status.carrier_unchecked")

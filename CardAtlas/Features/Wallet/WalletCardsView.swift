@@ -769,6 +769,7 @@ struct WalletCardsView: View {
 
     private var compactStatusBar: some View {
         let ready = status?.isReady == true && scanError == nil
+        let dotColor: Color = ready ? .green : (status?.hasHotdogConnectionFailure == true ? .red : .orange)
         return HStack(spacing: 10) {
             Button {
                 Haptics.selection()
@@ -776,9 +777,9 @@ struct WalletCardsView: View {
             } label: {
                 HStack(spacing: 9) {
                     Circle()
-                        .fill(ready ? Color.green : Color.orange)
+                        .fill(dotColor)
                         .frame(width: 8, height: 8)
-                        .shadow(color: (ready ? Color.green : Color.orange).opacity(0.6), radius: 4)
+                        .shadow(color: dotColor.opacity(0.6), radius: 4)
 
                     Text(status?.summary ?? String(localized: "wallet.status.checking"))
                         .font(.caption.weight(.semibold))

@@ -98,6 +98,12 @@ jobs:
             - **`CardAtlas-hotd0g-only.ipa`** — Ad-hoc signed without App Group (`hotd0g` fallback only).
             - **`CardAtlas-trollstore.tipa`** — No-sandbox build for TrollStore.
             - **`SHA256SUMS.txt`** / **`BUILD-INFO.txt`** — Checksums and build metadata.
+
+            > **Important for self-signing (`hotd0g`) / 自签重要提示**
+            >
+            > Keep `CFBundleIdentifier` in `Info.plist` identical to your provisioning profile's `application-identifier` (without the Team ID prefix). Otherwise `siriactionsd` rejects `hotd0g` with `NSCocoaErrorDomain (4097)` on iOS 15–18 and iOS 27.3 beta 2+.
+            >
+            > 使用个人证书或签名工具重签 `CardAtlas-unsigned.ipa` 时，请务必将 `CFBundleIdentifier` 改为与描述文件 `application-identifier`（去掉 Team ID 前缀）完全一致，否则在需要走 `hotd0g` 的系统上会报 `NSCocoaErrorDomain (4097)` 无法读取钱包卡片。
           files: |
             dist/CardAtlas-unsigned.ipa
             dist/CardAtlas.ipa

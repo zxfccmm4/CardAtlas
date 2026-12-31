@@ -97,7 +97,8 @@ CardAtlas 是一款原生 **SwiftUI** 应用，采用 **Swift 6 严格并发**�
 | `SHA256SUMS.txt` · `BUILD-INFO.txt` | — | 校验值与构建元数据 |
 
 > [!NOTE]
-> 在 **iOS 26+** 上，`worse_query` 需要签名工具保留 App Group 权限；在 **iOS 15–18** 与 **iOS 27.3 beta 2+** 上，CardAtlas 会自动回退到 `hotd0g`。
+> - 在 **iOS 26+** 上，`worse_query` 需要签名工具保留 App Group 权限；在 **iOS 15–18** 与 **iOS 27.3 beta 2+** 上，CardAtlas 会自动回退到 `hotd0g`。
+> - **自签 `CardAtlas-unsigned.ipa` 时**，请务必保持 `Info.plist` 的 **`CFBundleIdentifier` 与描述文件的 `application-identifier`（去掉 Team ID 前缀）完全一致**；否则 `hotd0g` 连接 `siriactionsd` 会报错 `NSCocoaErrorDomain (4097)` 并无法读取钱包卡片。（修改 Bundle ID 会被视为新 App 安装，如有旧备份请先导出。）
 
 > [!TIP]
 > 每次修改钱包卡面前均会自动生成原始备份，可随时在「**钱包**」标签页中查看或一键还原。

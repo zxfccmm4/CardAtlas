@@ -97,7 +97,8 @@ Every version tag (`v*`) automatically publishes **arm64** packages to **[GitHub
 | `SHA256SUMS.txt` · `BUILD-INFO.txt` | — | Verification checksums and build metadata |
 
 > [!NOTE]
-> On **iOS 26+**, `worse_query` requires your signer to preserve an App Group entitlement. On **iOS 15–18** and **iOS 27.3 beta 2+**, CardAtlas automatically falls back to `hotd0g`.
+> - On **iOS 26+**, `worse_query` requires your signer to preserve an App Group entitlement. On **iOS 15–18** and **iOS 27.3 beta 2+**, CardAtlas automatically falls back to `hotd0g`.
+> - **When self-signing `CardAtlas-unsigned.ipa`**, make sure `CFBundleIdentifier` in `Info.plist` **matches the provisioning profile's `application-identifier`** (without the Team ID prefix). Otherwise `siriactionsd` rejects `hotd0g` with `NSCocoaErrorDomain (4097)`. (Changing the Bundle ID installs it as a separate app, so export any backups first.)
 
 > [!TIP]
 > Automatic original-artwork backups are created before skinning a pass — you can inspect or restore them anytime from the **Wallet** tab.

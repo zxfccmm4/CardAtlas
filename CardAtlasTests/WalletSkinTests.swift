@@ -185,4 +185,63 @@ final class WalletSkinTests: XCTestCase {
         let pdfDoc = try XCTUnwrap(CGPDFDocument(try XCTUnwrap(CGDataProvider(data: assets.pdfData as CFData))))
         XCTAssertEqual(pdfDoc.numberOfPages, 1)
     }
+
+    func testAccessStatusDetectsHotdogSignatureMismatchAndConnectionFailure() {
+        let mismatch = WalletAccessStatus(
+            directAccess: false,
+            worseQueryAvailable: false,
+            worseQuerySupportedOS: false,
+            appGroup: "group.example.1",
+            hotdogCarrierState: 2,
+            hotdogStatus: "connection failed: NSCocoaErrorDomain (4097) [siri=1 dev=0 proto=1 sb=0; the Siri Shortcuts service doesn't recognize this app's signature (see the line above)]",
+            route: .auto,
+            isSimulated: false
+        )
+        XCTAssertTrue(mismatch.hasHotdogSignatureMismatch)
+        XCTAssertTrue(mismatch.hasHotdogConnectionFailure)
+        XCTAssertFalse(mismatch.isHotdogReady)
+        XCTAssertFalse(mismatch.isReady)
+        XCTAssertEqual(mismatch.summary, String(localized: "wallet.status.summary_hotdog_signature"))
+
+        let lost = WalletAccessStatus(
+            directAccess: false,
+            worseQueryAvailable: false,
+            worseQuerySupportedOS: false,
+            appGroup: nil,
+            hotdogCarrierState: 2,
+            hotdogStatus: "connection lost: interrupted",
+            route: .preferHotdog,
+            isSimulated: false
+        )
+        XCTAssertFalse(lost.hasHotdogSignatureMismatch)
+        XCTAssertTrue(lost.hasHotdogConnectionFailure)
+        XCTAssertFalse(lost.isReady)
+        XCTAssertEqual(lost.summary, String(localized: "wallet.status.summary_hotdog_failed"))
+
+        let wqStillWorks = WalletAccessStatus(
+            directAccess: false,
+            worseQueryAvailable: true,
+            worseQuerySupportedOS: true,
+            appGroup: "group.example.1",
+            hotdogCarrierState: 2,
+            hotdogStatus: "connection failed: NSCocoaErrorDomain (4097)",
+            route: .auto,
+            isSimulated: false
+        )
+        XCTAssertTrue(wqStillWorks.isReady)
+        XCTAssertEqual(wqStillWorks.summary, String(localized: "wallet.status.summary_worse_query"))
+
+        let wqOnlyUnavailable = WalletAccessStatus(
+            directAccess: false,
+            worseQueryAvailable: false,
+            worseQuerySupportedOS: true,
+            appGroup: "group.example.1",
+            hotdogCarrierState: 2,
+            hotdogStatus: "active (Carrier)",
+            route: .worseQueryOnly,
+            isSimulated: false
+        )
+        XCTAssertFalse(wqOnlyUnavailable.isReady)
+        XCTAssertEqual(wqOnlyUnavailable.summary, String(localized: "wallet.status.summary_not_ready"))
+    }
 }
