@@ -2617,6 +2617,74 @@
         }
       }
     },
+    "about.whats_new.selfsign.body" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "When self-signing, keep CFBundleIdentifier identical to your profile's application-identifier (without the Team ID prefix), or hotd0g will fail with NSCocoaErrorDomain (4097)."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自己署名時は CFBundleIdentifier をプロファイルの application-identifier（Team ID を除く）と一致させてください。不一致の場合 hotd0g が NSCocoaErrorDomain (4097) で失敗します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자체 서명 시 CFBundleIdentifier를 프로파일의 application-identifier(Team ID 제외)와 일치시키세요. 일치하지 않으면 hotd0g가 NSCocoaErrorDomain (4097) 오류로 실패합니다."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自签时需保持 CFBundleIdentifier 与 application-identifier（去掉 Team ID 前缀）一致，否则在需要走 hotd0g 的系统上会报 NSCocoaErrorDomain (4097) 无法读取钱包卡片。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自簽時需保持 CFBundleIdentifier 與 application-identifier（去掉 Team ID 前綴）一致，否則在需要走 hotd0g 的系統上會報 NSCocoaErrorDomain (4097) 無法讀取錢包卡片。"
+          }
+        }
+      }
+    },
+    "about.whats_new.selfsign.title" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Self-Signing Tip"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自己署名時の注意"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자체 서명 안내"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自签安装提示"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "自簽安裝提示"
+          }
+        }
+      }
+    },
     "about.whats_new.title" : {
       "localizations" : {
         "en" : {

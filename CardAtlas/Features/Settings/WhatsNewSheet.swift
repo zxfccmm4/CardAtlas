@@ -106,6 +106,18 @@ struct WhatsNewSheet: View {
                                     value: revealed
                                 )
                         }
+
+                        selfSignNote
+                            .padding(.top, 4)
+                            .opacity(revealed ? 1 : 0)
+                            .offset(y: revealed || reduceMotion ? 0 : 14)
+                            .animation(
+                                AppMotion.resolve(
+                                    AppMotion.smooth.delay(0.20 + Double(features.count) * 0.06),
+                                    reduceMotion: reduceMotion
+                                ),
+                                value: revealed
+                            )
                     }
                     .padding(.horizontal, 24)
                     .padding(.top, 26)
@@ -262,6 +274,34 @@ struct WhatsNewSheet: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             Spacer(minLength: 0)
+        }
+    }
+
+    private var selfSignNote: some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(systemName: "exclamationmark.triangle.fill")
+                .font(.subheadline)
+                .foregroundStyle(.orange)
+                .padding(.top, 2)
+
+            VStack(alignment: .leading, spacing: 3) {
+                Text("about.whats_new.selfsign.title")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(Theme.textPrimary)
+
+                Text("about.whats_new.selfsign.body")
+                    .font(.footnote)
+                    .foregroundStyle(Theme.textSecondary)
+                    .lineSpacing(2.5)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+            Spacer(minLength: 0)
+        }
+        .padding(14)
+        .background(Color.orange.opacity(colorScheme == .dark ? 0.14 : 0.09), in: RoundedRectangle(cornerRadius: Theme.Radius.panel, style: .continuous))
+        .overlay {
+            RoundedRectangle(cornerRadius: Theme.Radius.panel, style: .continuous)
+                .strokeBorder(Color.orange.opacity(colorScheme == .dark ? 0.30 : 0.24), lineWidth: 0.6)
         }
     }
 
