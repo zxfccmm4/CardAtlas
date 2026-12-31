@@ -1,0 +1,2989 @@
+{
+ "loaderData": {
+  "root": {
+   "locale": "en",
+   "theme": "system",
+   "user": null,
+   "turnstileSiteKey": "0x4AAAAAAFAZPw_g8mLO4Dx-",
+   "devLogin": false,
+   "appleEnabled": true,
+   "emailLogin": true,
+   "unreadNotifications": 0,
+   "hasAds": false,
+   "timeZone": "UTC",
+   "rumSampleRate": 0.25,
+   "changelogLatest": "2026-12-14-maker-zz-brands-fashion-bath",
+   "imgHost": null,
+   "mainland": false
+  },
+  "routes/_site": {
+   "footerAd": null,
+   "houseFooter": true,
+   "day": 20806
+  },
+  "routes/_site.explore": {
+   "filters": {
+    "q": "",
+    "sort": "popular",
+    "period": "day",
+    "type": null,
+    "theme": null,
+    "region": null,
+    "issuer": null,
+    "network": null,
+    "origin": null,
+    "tag": null,
+    "featured": false,
+    "clean": false,
+    "layers": false
+   },
+   "cursor": null,
+   "page": {
+    "items": [
+     {
+      "id": "g5lm22n1ym",
+      "title": "百夫长黑卡",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#121214",
+      "images": {
+       "png": "/img/cards/g5lm22n1ym/v2/card.png",
+       "w1536": "/img/cards/g5lm22n1ym/v2/w1536.webp",
+       "w640": "/img/cards/g5lm22n1ym/v2/w640.webp",
+       "w1024": "/img/cards/g5lm22n1ym/v2/w1024.webp",
+       "w480": "/img/cards/g5lm22n1ym/v2/w480.webp"
+      },
+      "author": {
+       "id": "vCklURtWySY6NNURB0RP5gCiUJvwIj4r",
+       "name": "aquabet",
+       "handle": "aquabet",
+       "image": "/img/avatars/vCklURtWySY6NNURB0RP5gCiUJvwIj4r/muf7itor.webp"
+      },
+      "likeCount": 290,
+      "downloadCount": 23591,
+      "commentCount": 4,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790234832721,
+      "createdAt": 1790234820405
+     },
+     {
+      "id": "3AUQeNPlEz",
+      "title": "百夫长白金卡",
+      "titleEn": null,
+      "issuer": {
+       "slug": "american-express-us",
+       "zh": "美国运通（美国）",
+       "en": "American Express (Amex) US",
+       "ja": "アメリカン・エキスプレス（米国）",
+       "ko": null,
+       "zht": "美國運通（美國）"
+      },
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#adafb1",
+      "images": {
+       "png": "/img/cards/3AUQeNPlEz/v1/card.png",
+       "w1536": "/img/cards/3AUQeNPlEz/v1/w1536.webp",
+       "w640": "/img/cards/3AUQeNPlEz/v1/w640.webp",
+       "w1024": "/img/cards/3AUQeNPlEz/v1/w1024.webp",
+       "w480": "/img/cards/3AUQeNPlEz/v1/w480.webp"
+      },
+      "author": {
+       "id": "fAYc0HfOcv5yK1N8dDXd69g8kAAJcrLP",
+       "name": "勾国宇",
+       "handle": "huyifeizx",
+       "image": "/img/avatars/fAYc0HfOcv5yK1N8dDXd69g8kAAJcrLP/muh02cvu.webp"
+      },
+      "likeCount": 252,
+      "downloadCount": 18602,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "US",
+      "publishedAt": 1790344834261,
+      "createdAt": 1790344810419
+     },
+     {
+      "id": "4jxOppmhHZ",
+      "title": "Buckme",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#7125cd",
+      "images": {
+       "png": "/img/cards/4jxOppmhHZ/v1/card.png",
+       "w1536": "/img/cards/4jxOppmhHZ/v1/w1536.webp",
+       "w640": "/img/cards/4jxOppmhHZ/v1/w640.webp",
+       "w1024": "/img/cards/4jxOppmhHZ/v1/w1024.webp",
+       "w480": "/img/cards/4jxOppmhHZ/v1/w480.webp"
+      },
+      "author": {
+       "id": "FH6gY63AwpwK2H2iAPQ3mAErU6wTCltg",
+       "name": "Carder",
+       "handle": "carder",
+       "image": "/img/avatars/FH6gY63AwpwK2H2iAPQ3mAErU6wTCltg/muu4lria.webp"
+      },
+      "likeCount": 18,
+      "downloadCount": 852,
+      "commentCount": 1,
+      "likedByViewer": false,
+      "typeSlug": "emoney",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1795121639240,
+      "createdAt": 1795121625161
+     },
+     {
+      "id": "Ckzksw0UQb",
+      "title": "American Express® Gold Card",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#c9b76b",
+      "images": {
+       "png": "/img/cards/Ckzksw0UQb/v1/card.png",
+       "w1536": "/img/cards/Ckzksw0UQb/v1/w1536.webp",
+       "w640": "/img/cards/Ckzksw0UQb/v1/w640.webp",
+       "w1024": "/img/cards/Ckzksw0UQb/v1/w1024.webp",
+       "w480": "/img/cards/Ckzksw0UQb/v1/w480.webp"
+      },
+      "author": {
+       "id": "xRD5b9c4zlg2juU9rHAFhmMMnx8ICyf6",
+       "name": "moppi",
+       "handle": "v9c8455gws",
+       "image": null
+      },
+      "likeCount": 81,
+      "downloadCount": 6716,
+      "commentCount": 1,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790434524811,
+      "createdAt": 1790434514695
+     },
+     {
+      "id": "DYotinEyH4",
+      "title": "Amex Centurion \"The Garden\" Original Design",
+      "titleEn": null,
+      "issuer": {
+       "slug": "american-express-us",
+       "zh": "美国运通（美国）",
+       "en": "American Express (Amex) US",
+       "ja": "アメリカン・エキスプレス（米国）",
+       "ko": null,
+       "zht": "美國運通（美國）"
+      },
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#2e2f2c",
+      "images": {
+       "png": "/img/cards/DYotinEyH4/v1/card.png",
+       "w1536": "/img/cards/DYotinEyH4/v1/w1536.webp",
+       "w640": "/img/cards/DYotinEyH4/v1/w640.webp",
+       "w1024": "/img/cards/DYotinEyH4/v1/w1024.webp",
+       "w480": "/img/cards/DYotinEyH4/v1/w480.webp"
+      },
+      "author": {
+       "id": "4MUD9ru3KqCGHlGn6EQ2zsCrMt1ROa1F",
+       "name": "Louie D S Nunes",
+       "handle": "louieikishima",
+       "image": "/img/avatars/4MUD9ru3KqCGHlGn6EQ2zsCrMt1ROa1F/mvo36yc5.webp"
+      },
+      "likeCount": 7,
+      "downloadCount": 467,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1792982805294,
+      "createdAt": 1792982791464
+     },
+     {
+      "id": "JzPsUWjvCZ",
+      "title": "American Depress",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#cb9969",
+      "images": {
+       "png": "/img/cards/JzPsUWjvCZ/v1/card.png",
+       "w1536": "/img/cards/JzPsUWjvCZ/v1/w1536.webp",
+       "w640": "/img/cards/JzPsUWjvCZ/v1/w640.webp",
+       "w1024": "/img/cards/JzPsUWjvCZ/v1/w1024.webp",
+       "w480": "/img/cards/JzPsUWjvCZ/v1/w480.webp"
+      },
+      "author": {
+       "id": "GQK11Va8lHGFlz2cz9QPudtU1Y3vgSov",
+       "name": "Shan Afnas",
+       "handle": "5knhh8th24",
+       "image": null
+      },
+      "likeCount": 137,
+      "downloadCount": 5513,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790277042967,
+      "createdAt": 1790277033486
+     },
+     {
+      "id": "aaj4bD3eJD",
+      "title": "American Black",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#161616",
+      "images": {
+       "png": "/img/cards/aaj4bD3eJD/v1/card.png",
+       "w1536": "/img/cards/aaj4bD3eJD/v1/w1536.webp",
+       "w640": "/img/cards/aaj4bD3eJD/v1/w640.webp",
+       "w1024": "/img/cards/aaj4bD3eJD/v1/w1024.webp",
+       "w480": "/img/cards/aaj4bD3eJD/v1/w480.webp"
+      },
+      "author": {
+       "id": "5W2mg1emB7DU0W4QSoWYbiqfjKh8yCKJ",
+       "name": "Fk-47",
+       "handle": "paladinofk",
+       "image": "/img/avatars/5W2mg1emB7DU0W4QSoWYbiqfjKh8yCKJ/murj8zwq.webp"
+      },
+      "likeCount": 61,
+      "downloadCount": 3245,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "BR",
+      "publishedAt": 1790979799021,
+      "createdAt": 1790979787337
+     },
+     {
+      "id": "SWTnIApvLi",
+      "title": "UNO Reverse Red",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#b00802",
+      "images": {
+       "png": "/img/cards/SWTnIApvLi/v1/card.png",
+       "w1536": "/img/cards/SWTnIApvLi/v1/w1536.webp",
+       "w640": "/img/cards/SWTnIApvLi/v1/w640.webp",
+       "w1024": "/img/cards/SWTnIApvLi/v1/w1024.webp",
+       "w480": "/img/cards/SWTnIApvLi/v1/w480.webp"
+      },
+      "author": {
+       "id": "QMuF1gSWosttzdaLyw6Gcfw9Cz6tW313",
+       "name": "Robin",
+       "handle": "rob",
+       "image": null
+      },
+      "likeCount": 65,
+      "downloadCount": 2087,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "art",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790964579523,
+      "createdAt": 1790964568447
+     },
+     {
+      "id": "6KzPjJQbWq",
+      "title": "BuckMe Card",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#7115cd",
+      "images": {
+       "png": "/img/cards/6KzPjJQbWq/v1/card.png",
+       "w1536": "/img/cards/6KzPjJQbWq/v1/w1536.webp",
+       "w640": "/img/cards/6KzPjJQbWq/v1/w640.webp",
+       "w1024": "/img/cards/6KzPjJQbWq/v1/w1024.webp",
+       "w480": "/img/cards/6KzPjJQbWq/v1/w480.webp"
+      },
+      "author": {
+       "id": "btdJ5gRtApwmwpQ69jNouMrmQCXqY6f9",
+       "name": "Jimmy Mac",
+       "handle": "stuntmanjimmy",
+       "image": "/img/avatars/btdJ5gRtApwmwpQ69jNouMrmQCXqY6f9/mx1apmk4.webp"
+      },
+      "likeCount": 0,
+      "downloadCount": 101,
+      "commentCount": 1,
+      "likedByViewer": false,
+      "typeSlug": "art",
+      "regionCode": null,
+      "publishedAt": 1796958921089,
+      "createdAt": 1796958904347
+     },
+     {
+      "id": "tjtp0178Fm",
+      "title": "美国运通-百夫长-黑卡-艺术设计款",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#161716",
+      "images": {
+       "png": "/img/cards/tjtp0178Fm/v1/card.png",
+       "w1536": "/img/cards/tjtp0178Fm/v1/w1536.webp",
+       "w640": "/img/cards/tjtp0178Fm/v1/w640.webp",
+       "w1024": "/img/cards/tjtp0178Fm/v1/w1024.webp",
+       "w480": "/img/cards/tjtp0178Fm/v1/w480.webp"
+      },
+      "author": {
+       "id": "mT1AuCxx7Fj1PYjy1fuuV0OjRGw9dM0c",
+       "name": "拾萬",
+       "handle": "waferwan",
+       "image": "/img/avatars/mT1AuCxx7Fj1PYjy1fuuV0OjRGw9dM0c/muf7jcbc.webp"
+      },
+      "likeCount": 204,
+      "downloadCount": 11834,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790235518602,
+      "createdAt": 1790235509041
+     },
+     {
+      "id": "r6381QWUmy",
+      "title": "Apple liquid glass",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#ededed",
+      "images": {
+       "png": "/img/cards/r6381QWUmy/v1/card.png",
+       "w1536": "/img/cards/r6381QWUmy/v1/w1536.webp",
+       "w640": "/img/cards/r6381QWUmy/v1/w640.webp",
+       "w1024": "/img/cards/r6381QWUmy/v1/w1024.webp",
+       "w480": "/img/cards/r6381QWUmy/v1/w480.webp"
+      },
+      "author": {
+       "id": "JswYeVixuIOmGSXruhUMUoghZwIsCJZ7",
+       "name": "Owen NG",
+       "handle": "ngyatho22",
+       "image": "/img/avatars/JswYeVixuIOmGSXruhUMUoghZwIsCJZ7/mufezjb4.webp"
+      },
+      "likeCount": 140,
+      "downloadCount": 4355,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "US",
+      "publishedAt": 1790249724118,
+      "createdAt": 1790249713023
+     },
+     {
+      "id": "hyGY18APHA",
+      "title": "特朗普金卡",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#b08f33",
+      "images": {
+       "png": "/img/cards/hyGY18APHA/v1/card.png",
+       "w1536": "/img/cards/hyGY18APHA/v1/w1536.webp",
+       "w640": "/img/cards/hyGY18APHA/v1/w640.webp",
+       "w1024": "/img/cards/hyGY18APHA/v1/w1024.webp",
+       "w480": "/img/cards/hyGY18APHA/v1/w480.webp"
+      },
+      "author": {
+       "id": "rCn6R2WPSlhPaDX9swpikUcER2AaeZEb",
+       "name": "東谋 oO",
+       "handle": "donotmove",
+       "image": "/img/avatars/rCn6R2WPSlhPaDX9swpikUcER2AaeZEb/mufe36ll.webp"
+      },
+      "likeCount": 56,
+      "downloadCount": 3269,
+      "commentCount": 1,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790236562949,
+      "createdAt": 1790235665513
+     },
+     {
+      "id": "psJG4HTXMX",
+      "title": "運通白金卡藝術款",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#cecfcf",
+      "images": {
+       "png": "/img/cards/psJG4HTXMX/v1/card.png",
+       "w1536": "/img/cards/psJG4HTXMX/v1/w1536.webp",
+       "w640": "/img/cards/psJG4HTXMX/v1/w640.webp",
+       "w1024": "/img/cards/psJG4HTXMX/v1/w1024.webp",
+       "w480": "/img/cards/psJG4HTXMX/v1/w480.webp"
+      },
+      "author": {
+       "id": "sj92pmXnEw4tLj7VO33U6AFalQXry8gd",
+       "name": "Pércy Von Pun",
+       "handle": "percyck",
+       "image": null
+      },
+      "likeCount": 129,
+      "downloadCount": 6538,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "US",
+      "publishedAt": 1790263964670,
+      "createdAt": 1790263952684
+     },
+     {
+      "id": "4tJ3lMXLzK",
+      "title": "Benjamin Peeking | Ripped Paper",
+      "titleEn": null,
+      "issuer": {
+       "slug": "apple",
+       "zh": "苹果",
+       "en": "Apple",
+       "ja": null,
+       "ko": null,
+       "zht": "Apple"
+      },
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#ede9e3",
+      "images": {
+       "png": "/img/cards/4tJ3lMXLzK/v1/card.png",
+       "w1536": "/img/cards/4tJ3lMXLzK/v1/w1536.webp",
+       "w640": "/img/cards/4tJ3lMXLzK/v1/w640.webp",
+       "w1024": "/img/cards/4tJ3lMXLzK/v1/w1024.webp",
+       "w480": "/img/cards/4tJ3lMXLzK/v1/w480.webp"
+      },
+      "author": {
+       "id": "F1a4YFN6jgZDNKiFAz1LNOnfOPi6GJRg",
+       "name": "cioara",
+       "handle": "cioara",
+       "image": "/img/avatars/F1a4YFN6jgZDNKiFAz1LNOnfOPi6GJRg/mvmdfdw2.webp"
+      },
+      "likeCount": 24,
+      "downloadCount": 557,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1792952738698,
+      "createdAt": 1792952724503
+     },
+     {
+      "id": "ijJEklufk6",
+      "title": "Unlimited",
+      "titleEn": null,
+      "issuerName": "santander",
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#050504",
+      "images": {
+       "png": "/img/cards/ijJEklufk6/v1/card.png",
+       "w1536": "/img/cards/ijJEklufk6/v1/w1536.webp",
+       "w640": "/img/cards/ijJEklufk6/v1/w640.webp",
+       "w1024": "/img/cards/ijJEklufk6/v1/w1024.webp",
+       "w480": "/img/cards/ijJEklufk6/v1/w480.webp"
+      },
+      "author": {
+       "id": "5W2mg1emB7DU0W4QSoWYbiqfjKh8yCKJ",
+       "name": "Fk-47",
+       "handle": "paladinofk",
+       "image": "/img/avatars/5W2mg1emB7DU0W4QSoWYbiqfjKh8yCKJ/murj8zwq.webp"
+      },
+      "likeCount": 19,
+      "downloadCount": 1166,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "BR",
+      "publishedAt": 1790979974805,
+      "createdAt": 1790979958999
+     },
+     {
+      "id": "0YYv8tgrBb",
+      "title": "American Express Platinum Card - Tom & Jerry",
+      "titleEn": null,
+      "issuer": {
+       "slug": "american-express-us",
+       "zh": "美国运通（美国）",
+       "en": "American Express (Amex) US",
+       "ja": "アメリカン・エキスプレス（米国）",
+       "ko": null,
+       "zht": "美國運通（美國）"
+      },
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#cecfd0",
+      "images": {
+       "png": "/img/cards/0YYv8tgrBb/v1/card.png",
+       "w1536": "/img/cards/0YYv8tgrBb/v1/w1536.webp",
+       "w640": "/img/cards/0YYv8tgrBb/v1/w640.webp",
+       "w1024": "/img/cards/0YYv8tgrBb/v1/w1024.webp",
+       "w480": "/img/cards/0YYv8tgrBb/v1/w480.webp"
+      },
+      "author": {
+       "id": "DyFaLt7V1ICcaCVlycx4ZUi452KJ5dYF",
+       "name": "Luis Caralhão",
+       "handle": "art",
+       "image": "/img/avatars/DyFaLt7V1ICcaCVlycx4ZUi452KJ5dYF/mumq20m8.webp"
+      },
+      "likeCount": 38,
+      "downloadCount": 942,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790976404425,
+      "createdAt": 1790976392411
+     },
+     {
+      "id": "iKWJnLYLEk",
+      "title": "Clam Money",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#367618",
+      "images": {
+       "png": "/img/cards/iKWJnLYLEk/v2/card.png",
+       "w1536": "/img/cards/iKWJnLYLEk/v2/w1536.webp",
+       "w640": "/img/cards/iKWJnLYLEk/v2/w640.webp",
+       "w1024": "/img/cards/iKWJnLYLEk/v2/w1024.webp",
+       "w480": "/img/cards/iKWJnLYLEk/v2/w480.webp"
+      },
+      "author": {
+       "id": "FY1mQOmQVWPKbPOCJ60Awi80hoDxpGlx",
+       "name": "CardSleeves",
+       "handle": "cardsleeves",
+       "image": "/img/avatars/FY1mQOmQVWPKbPOCJ60Awi80hoDxpGlx/mwfl9w8e.webp"
+      },
+      "likeCount": 45,
+      "downloadCount": 1627,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "art",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790544607959,
+      "createdAt": 1790544595752
+     },
+     {
+      "id": "utQMrkNChM",
+      "title": "AMEX - American Express",
+      "titleEn": null,
+      "issuer": {
+       "slug": "american-express-us",
+       "zh": "美国运通（美国）",
+       "en": "American Express (Amex) US",
+       "ja": "アメリカン・エキスプレス（米国）",
+       "ko": null,
+       "zht": "美國運通（美國）"
+      },
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#141414",
+      "images": {
+       "png": "/img/cards/utQMrkNChM/v1/card.png",
+       "w1536": "/img/cards/utQMrkNChM/v1/w1536.webp",
+       "w640": "/img/cards/utQMrkNChM/v1/w640.webp",
+       "w1024": "/img/cards/utQMrkNChM/v1/w1024.webp",
+       "w480": "/img/cards/utQMrkNChM/v1/w480.webp"
+      },
+      "author": {
+       "id": "H5C5U0yhjA3bqmnfH60FZ1TJByPysmFZ",
+       "name": "Noam Cras-Brancher",
+       "handle": "noamcrasbranch",
+       "image": "/img/avatars/H5C5U0yhjA3bqmnfH60FZ1TJByPysmFZ/mva3u0tm.webp"
+      },
+      "likeCount": 1,
+      "downloadCount": 209,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1796296003894,
+      "createdAt": 1796295980962
+     },
+     {
+      "id": "M0lZSFbjfU",
+      "title": "Itaú personalite the one",
+      "titleEn": null,
+      "issuer": {
+       "slug": "itau",
+       "zh": "伊塔乌联合银行",
+       "en": "Itaú Unibanco",
+       "ja": null,
+       "ko": null,
+       "zht": "伊塔烏聯合銀行"
+      },
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#050505",
+      "images": {
+       "png": "/img/cards/M0lZSFbjfU/v1/card.png",
+       "w1536": "/img/cards/M0lZSFbjfU/v1/w1536.webp",
+       "w640": "/img/cards/M0lZSFbjfU/v1/w640.webp",
+       "w1024": "/img/cards/M0lZSFbjfU/v1/w1024.webp",
+       "w480": "/img/cards/M0lZSFbjfU/v1/w480.webp"
+      },
+      "author": {
+       "id": "knpfWQDT0VvIUsD3gU1aXvGXUmTolAuI",
+       "name": "Christopher Dìniz",
+       "handle": "christopherdnz",
+       "image": "/img/avatars/knpfWQDT0VvIUsD3gU1aXvGXUmTolAuI/mvyv5yrm.webp"
+      },
+      "likeCount": 4,
+      "downloadCount": 168,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "BR",
+      "publishedAt": 1793673386776,
+      "createdAt": 1793673365609
+     },
+     {
+      "id": "uzJawpHnQV",
+      "title": "American Express® Centurion Card (Highest Resolution)",
+      "titleEn": null,
+      "issuer": {
+       "slug": "american-express-us",
+       "zh": "美国运通（美国）",
+       "en": "American Express (Amex) US",
+       "ja": "アメリカン・エキスプレス（米国）",
+       "ko": null,
+       "zht": "美國運通（美國）"
+      },
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#121214",
+      "images": {
+       "png": "/img/cards/uzJawpHnQV/v1/card.png",
+       "w1536": "/img/cards/uzJawpHnQV/v1/w1536.webp",
+       "w640": "/img/cards/uzJawpHnQV/v1/w640.webp",
+       "w1024": "/img/cards/uzJawpHnQV/v1/w1024.webp",
+       "w480": "/img/cards/uzJawpHnQV/v1/w480.webp"
+      },
+      "author": {
+       "id": "ZZh4dO3eOai2AsMqIFuMYa8jtMjli1aT",
+       "name": "Elmo",
+       "handle": "elmo",
+       "image": "/img/avatars/ZZh4dO3eOai2AsMqIFuMYa8jtMjli1aT/muj7fjjb.webp"
+      },
+      "likeCount": 72,
+      "downloadCount": 4493,
+      "commentCount": 2,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "US",
+      "publishedAt": 1790721204169,
+      "createdAt": 1790721191643
+     },
+     {
+      "id": "TdBtIPDADD",
+      "title": "Revolut Ultra",
+      "titleEn": null,
+      "issuer": {
+       "slug": "revolut",
+       "zh": "Revolut",
+       "en": "Revolut",
+       "ja": null,
+       "ko": null,
+       "zht": null
+      },
+      "issuerInTitle": "title",
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#d0d1d1",
+      "images": {
+       "png": "/img/cards/TdBtIPDADD/v1/card.png",
+       "w1536": "/img/cards/TdBtIPDADD/v1/w1536.webp",
+       "w640": "/img/cards/TdBtIPDADD/v1/w640.webp",
+       "w1024": "/img/cards/TdBtIPDADD/v1/w1024.webp",
+       "w480": "/img/cards/TdBtIPDADD/v1/w480.webp"
+      },
+      "author": {
+       "id": "aAMkhmuRV6Sn0J37kA4N5k1qwj56fFhB",
+       "name": "Madame Lisa",
+       "handle": "madamelisa",
+       "image": "/img/avatars/aAMkhmuRV6Sn0J37kA4N5k1qwj56fFhB/mulmiusa.webp"
+      },
+      "likeCount": 62,
+      "downloadCount": 3312,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790616124301,
+      "createdAt": 1790616111381
+     },
+     {
+      "id": "O7BcIkaRu4",
+      "title": "American Express® Business Platinum Card",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#ced0d2",
+      "images": {
+       "png": "/img/cards/O7BcIkaRu4/v1/card.png",
+       "w1536": "/img/cards/O7BcIkaRu4/v1/w1536.webp",
+       "w640": "/img/cards/O7BcIkaRu4/v1/w640.webp",
+       "w1024": "/img/cards/O7BcIkaRu4/v1/w1024.webp",
+       "w480": "/img/cards/O7BcIkaRu4/v1/w480.webp"
+      },
+      "author": {
+       "id": "ZZh4dO3eOai2AsMqIFuMYa8jtMjli1aT",
+       "name": "Elmo",
+       "handle": "elmo",
+       "image": "/img/avatars/ZZh4dO3eOai2AsMqIFuMYa8jtMjli1aT/muj7fjjb.webp"
+      },
+      "likeCount": 51,
+      "downloadCount": 3976,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1790524106161,
+      "createdAt": 1790524083350
+     },
+     {
+      "id": "BpK2IddcN7",
+      "title": "Apple Cash Spectrum",
+      "titleEn": null,
+      "issuer": {
+       "slug": "cash-app",
+       "zh": "Cash App",
+       "en": "Cash App",
+       "ja": null,
+       "ko": null,
+       "zht": null
+      },
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#0a0a0a",
+      "images": {
+       "png": "/img/cards/BpK2IddcN7/v1/card.png",
+       "w1536": "/img/cards/BpK2IddcN7/v1/w1536.webp",
+       "w640": "/img/cards/BpK2IddcN7/v1/w640.webp",
+       "w1024": "/img/cards/BpK2IddcN7/v1/w1024.webp",
+       "w480": "/img/cards/BpK2IddcN7/v1/w480.webp"
+      },
+      "author": {
+       "id": "4TE4xt4Qj7ujkdCOOXhyMsk9PtDh2S9Y",
+       "name": "Adam D",
+       "handle": "bloxsom2006",
+       "image": "/img/avatars/4TE4xt4Qj7ujkdCOOXhyMsk9PtDh2S9Y/mv0qqw0m.webp"
+      },
+      "likeCount": 30,
+      "downloadCount": 1229,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "US",
+      "publishedAt": 1791537031642,
+      "createdAt": 1791537013166
+     },
+     {
+      "id": "6JhybXdOzK",
+      "title": "I gotta do it, man",
+      "titleEn": null,
+      "status": "approved",
+      "featured": false,
+      "dominantColor": "#b4a990",
+      "images": {
+       "png": "/img/cards/6JhybXdOzK/v1/card.png",
+       "w1536": "/img/cards/6JhybXdOzK/v1/w1536.webp",
+       "w640": "/img/cards/6JhybXdOzK/v1/w640.webp",
+       "w1024": "/img/cards/6JhybXdOzK/v1/w1024.webp",
+       "w480": "/img/cards/6JhybXdOzK/v1/w480.webp"
+      },
+      "cleanTile": {
+       "w640": "/img/cards/6JhybXdOzK/v1/clean-w640.webp",
+       "w1536": "/img/cards/6JhybXdOzK/v1/clean.webp"
+      },
+      "author": {
+       "id": "xP2jruWb1Xvc9q77yFsyoSywGYXxNUuL",
+       "name": "Khaled Agamy",
+       "handle": "y4drgbt9pv",
+       "image": null
+      },
+      "likeCount": 47,
+      "downloadCount": 1460,
+      "commentCount": 0,
+      "likedByViewer": false,
+      "typeSlug": "payment",
+      "regionCode": "GLOBAL",
+      "publishedAt": 1791043334061,
+      "createdAt": 1791043023928
+     }
+    ],
+    "nextCursor": "WyJwZCIsOCw0Mi41ODU4MzcsIjZKaHliWGRPeksiXQ"
+   },
+   "total": 12260,
+   "facets": {
+    "total": 12260,
+    "byType": {
+     "art": 334,
+     "car-key": 278,
+     "emoney": 277,
+     "id": 37,
+     "payment": 9040,
+     "transit": 2294
+    }
+   },
+   "themeFacets": {
+    "total": 12260,
+    "byTheme": {
+     "nature": 1659,
+     "anime-cartoon": 2785,
+     "city-travel": 1742,
+     "cute": 2002,
+     "art-culture": 2283,
+     "luxury": 247,
+     "brands": 1715,
+     "sports": 274
+    }
+   },
+   "taxonomy": {
+    "types": [
+     {
+      "slug": "payment",
+      "zh": "借记卡或信用卡",
+      "en": "Debit or Credit Card",
+      "ja": "デビット／クレジットカード",
+      "ko": "신용·체크카드",
+      "zht": "簽帳金融卡或信用卡",
+      "icon": "credit-card"
+     },
+     {
+      "slug": "transit",
+      "zh": "交通卡",
+      "en": "Transit Card",
+      "ja": "交通系ICカード",
+      "ko": "교통카드",
+      "zht": null,
+      "icon": "train-front"
+     },
+     {
+      "slug": "id",
+      "zh": "驾照和身份证",
+      "en": "Driver’s License and ID",
+      "ja": "運転免許証と身分証明書",
+      "ko": "운전면허증 및 신분증",
+      "zht": "駕照和身分證",
+      "icon": "id-card"
+     },
+     {
+      "slug": "emoney",
+      "zh": "电子货币",
+      "en": "Electronic Money",
+      "ja": "電子マネー",
+      "ko": "전자화폐",
+      "zht": "電子貨幣",
+      "icon": "japanese-yen"
+     },
+     {
+      "slug": "car-key",
+      "zh": "车钥匙",
+      "en": "Car Key",
+      "ja": "車のキー",
+      "ko": "차 키",
+      "zht": "車鑰匙",
+      "icon": "car-front"
+     },
+     {
+      "slug": "art",
+      "zh": "艺术卡面",
+      "en": "Art Card",
+      "ja": "アートカード",
+      "ko": "아트 카드",
+      "zht": "藝術卡面",
+      "icon": "palette"
+     }
+    ],
+    "regions": [
+     {
+      "code": "GLOBAL",
+      "zh": "全球",
+      "en": "Global",
+      "ja": "グローバル",
+      "ko": "전 세계",
+      "zht": null,
+      "continent": "global"
+     },
+     {
+      "code": "CN",
+      "zh": "中国大陆",
+      "en": "China mainland",
+      "ja": "中国本土",
+      "ko": "중국 본토",
+      "zht": "中國大陸",
+      "continent": "asia"
+     },
+     {
+      "code": "HK",
+      "zh": "香港",
+      "en": "Hong Kong",
+      "ja": "香港",
+      "ko": "홍콩",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "MO",
+      "zh": "澳门",
+      "en": "Macao",
+      "ja": "マカオ",
+      "ko": "마카오",
+      "zht": "澳門",
+      "continent": "asia"
+     },
+     {
+      "code": "TW",
+      "zh": "台湾",
+      "en": "Taiwan",
+      "ja": "台湾",
+      "ko": "대만",
+      "zht": "台灣",
+      "continent": "asia"
+     },
+     {
+      "code": "JP",
+      "zh": "日本",
+      "en": "Japan",
+      "ja": "日本",
+      "ko": "일본",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "KR",
+      "zh": "韩国",
+      "en": "South Korea",
+      "ja": "韓国",
+      "ko": "한국",
+      "zht": "韓國",
+      "continent": "asia"
+     },
+     {
+      "code": "SG",
+      "zh": "新加坡",
+      "en": "Singapore",
+      "ja": "シンガポール",
+      "ko": "싱가포르",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "US",
+      "zh": "美国",
+      "en": "United States",
+      "ja": "アメリカ合衆国",
+      "ko": "미국",
+      "zht": "美國",
+      "continent": "north-america"
+     },
+     {
+      "code": "GB",
+      "zh": "英国",
+      "en": "United Kingdom",
+      "ja": "イギリス",
+      "ko": "영국",
+      "zht": "英國",
+      "continent": "europe"
+     },
+     {
+      "code": "CA",
+      "zh": "加拿大",
+      "en": "Canada",
+      "ja": "カナダ",
+      "ko": "캐나다",
+      "zht": null,
+      "continent": "north-america"
+     },
+     {
+      "code": "AU",
+      "zh": "澳大利亚",
+      "en": "Australia",
+      "ja": "オーストラリア",
+      "ko": "호주",
+      "zht": "澳洲",
+      "continent": "oceania"
+     },
+     {
+      "code": "AF",
+      "zh": "阿富汗",
+      "en": "Afghanistan",
+      "ja": "アフガニスタン",
+      "ko": "아프가니스탄",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "AL",
+      "zh": "阿尔巴尼亚",
+      "en": "Albania",
+      "ja": "アルバニア",
+      "ko": "알바니아",
+      "zht": "阿爾巴尼亞",
+      "continent": "europe"
+     },
+     {
+      "code": "DZ",
+      "zh": "阿尔及利亚",
+      "en": "Algeria",
+      "ja": "アルジェリア",
+      "ko": "알제리",
+      "zht": "阿爾及利亞",
+      "continent": "africa"
+     },
+     {
+      "code": "AD",
+      "zh": "安道尔",
+      "en": "Andorra",
+      "ja": "アンドラ",
+      "ko": "안도라",
+      "zht": "安道爾",
+      "continent": "europe"
+     },
+     {
+      "code": "AO",
+      "zh": "安哥拉",
+      "en": "Angola",
+      "ja": "アンゴラ",
+      "ko": "앙골라",
+      "zht": null,
+      "continent": "africa"
+     },
+     {
+      "code": "AG",
+      "zh": "安提瓜和巴布达",
+      "en": "Antigua and Barbuda",
+      "ja": "アンティグア・バーブーダ",
+      "ko": "앤티가 바부다",
+      "zht": "安地卡及巴布達",
+      "continent": "north-america"
+     },
+     {
+      "code": "AR",
+      "zh": "阿根廷",
+      "en": "Argentina",
+      "ja": "アルゼンチン",
+      "ko": "아르헨티나",
+      "zht": null,
+      "continent": "south-america"
+     },
+     {
+      "code": "AM",
+      "zh": "亚美尼亚",
+      "en": "Armenia",
+      "ja": "アルメニア",
+      "ko": "아르메니아",
+      "zht": "亞美尼亞",
+      "continent": "europe"
+     },
+     {
+      "code": "AT",
+      "zh": "奥地利",
+      "en": "Austria",
+      "ja": "オーストリア",
+      "ko": "오스트리아",
+      "zht": "奧地利",
+      "continent": "europe"
+     },
+     {
+      "code": "AZ",
+      "zh": "阿塞拜疆",
+      "en": "Azerbaijan",
+      "ja": "アゼルバイジャン",
+      "ko": "아제르바이잔",
+      "zht": "亞塞拜然",
+      "continent": "europe"
+     },
+     {
+      "code": "BS",
+      "zh": "巴哈马",
+      "en": "Bahamas",
+      "ja": "バハマ",
+      "ko": "바하마",
+      "zht": "巴哈馬",
+      "continent": "north-america"
+     },
+     {
+      "code": "BH",
+      "zh": "巴林",
+      "en": "Bahrain",
+      "ja": "バーレーン",
+      "ko": "바레인",
+      "zht": null,
+      "continent": "middle-east"
+     },
+     {
+      "code": "BD",
+      "zh": "孟加拉国",
+      "en": "Bangladesh",
+      "ja": "バングラデシュ",
+      "ko": "방글라데시",
+      "zht": "孟加拉",
+      "continent": "asia"
+     },
+     {
+      "code": "BB",
+      "zh": "巴巴多斯",
+      "en": "Barbados",
+      "ja": "バルバドス",
+      "ko": "바베이도스",
+      "zht": "巴貝多",
+      "continent": "north-america"
+     },
+     {
+      "code": "BY",
+      "zh": "白俄罗斯",
+      "en": "Belarus",
+      "ja": "ベラルーシ",
+      "ko": "벨라루스",
+      "zht": "白俄羅斯",
+      "continent": "europe"
+     },
+     {
+      "code": "BE",
+      "zh": "比利时",
+      "en": "Belgium",
+      "ja": "ベルギー",
+      "ko": "벨기에",
+      "zht": "比利時",
+      "continent": "europe"
+     },
+     {
+      "code": "BZ",
+      "zh": "伯利兹",
+      "en": "Belize",
+      "ja": "ベリーズ",
+      "ko": "벨리즈",
+      "zht": "貝里斯",
+      "continent": "north-america"
+     },
+     {
+      "code": "BJ",
+      "zh": "贝宁",
+      "en": "Benin",
+      "ja": "ベナン",
+      "ko": "베냉",
+      "zht": "貝南",
+      "continent": "africa"
+     },
+     {
+      "code": "BT",
+      "zh": "不丹",
+      "en": "Bhutan",
+      "ja": "ブータン",
+      "ko": "부탄",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "BO",
+      "zh": "玻利维亚",
+      "en": "Bolivia",
+      "ja": "ボリビア",
+      "ko": "볼리비아",
+      "zht": "玻利維亞",
+      "continent": "south-america"
+     },
+     {
+      "code": "BA",
+      "zh": "波斯尼亚和黑塞哥维那",
+      "en": "Bosnia and Herzegovina",
+      "ja": "ボスニア・ヘルツェゴビナ",
+      "ko": "보스니아 헤르체고비나",
+      "zht": "波士尼亞與赫塞哥維納",
+      "continent": "europe"
+     },
+     {
+      "code": "BW",
+      "zh": "博茨瓦纳",
+      "en": "Botswana",
+      "ja": "ボツワナ",
+      "ko": "보츠와나",
+      "zht": "波札那",
+      "continent": "africa"
+     },
+     {
+      "code": "BR",
+      "zh": "巴西",
+      "en": "Brazil",
+      "ja": "ブラジル",
+      "ko": "브라질",
+      "zht": null,
+      "continent": "south-america"
+     },
+     {
+      "code": "BN",
+      "zh": "文莱",
+      "en": "Brunei",
+      "ja": "ブルネイ",
+      "ko": "브루나이",
+      "zht": "汶萊",
+      "continent": "asia"
+     },
+     {
+      "code": "BG",
+      "zh": "保加利亚",
+      "en": "Bulgaria",
+      "ja": "ブルガリア",
+      "ko": "불가리아",
+      "zht": "保加利亞",
+      "continent": "europe"
+     },
+     {
+      "code": "BF",
+      "zh": "布基纳法索",
+      "en": "Burkina Faso",
+      "ja": "ブルキナファソ",
+      "ko": "부르키나파소",
+      "zht": "布吉納法索",
+      "continent": "africa"
+     },
+     {
+      "code": "BI",
+      "zh": "布隆迪",
+      "en": "Burundi",
+      "ja": "ブルンジ",
+      "ko": "부룬디",
+      "zht": "蒲隆地",
+      "continent": "africa"
+     },
+     {
+      "code": "KH",
+      "zh": "柬埔寨",
+      "en": "Cambodia",
+      "ja": "カンボジア",
+      "ko": "캄보디아",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "CM",
+      "zh": "喀麦隆",
+      "en": "Cameroon",
+      "ja": "カメルーン",
+      "ko": "카메룬",
+      "zht": "喀麥隆",
+      "continent": "africa"
+     },
+     {
+      "code": "CV",
+      "zh": "佛得角",
+      "en": "Cape Verde",
+      "ja": "カーボベルデ",
+      "ko": "카보베르데",
+      "zht": "維德角",
+      "continent": "africa"
+     },
+     {
+      "code": "CF",
+      "zh": "中非共和国",
+      "en": "Central African Republic",
+      "ja": "中央アフリカ共和国",
+      "ko": "중앙 아프리카 공화국",
+      "zht": "中非共和國",
+      "continent": "africa"
+     },
+     {
+      "code": "TD",
+      "zh": "乍得",
+      "en": "Chad",
+      "ja": "チャド",
+      "ko": "차드",
+      "zht": "查德",
+      "continent": "africa"
+     },
+     {
+      "code": "CL",
+      "zh": "智利",
+      "en": "Chile",
+      "ja": "チリ",
+      "ko": "칠레",
+      "zht": null,
+      "continent": "south-america"
+     },
+     {
+      "code": "CO",
+      "zh": "哥伦比亚",
+      "en": "Colombia",
+      "ja": "コロンビア",
+      "ko": "콜롬비아",
+      "zht": "哥倫比亞",
+      "continent": "south-america"
+     },
+     {
+      "code": "KM",
+      "zh": "科摩罗",
+      "en": "Comoros",
+      "ja": "コモロ",
+      "ko": "코모로",
+      "zht": "葛摩",
+      "continent": "africa"
+     },
+     {
+      "code": "CR",
+      "zh": "哥斯达黎加",
+      "en": "Costa Rica",
+      "ja": "コスタリカ",
+      "ko": "코스타리카",
+      "zht": "哥斯大黎加",
+      "continent": "north-america"
+     },
+     {
+      "code": "CI",
+      "zh": "科特迪瓦",
+      "en": "Côte d'Ivoire",
+      "ja": "コートジボワール",
+      "ko": "코트디부아르",
+      "zht": "象牙海岸",
+      "continent": "africa"
+     },
+     {
+      "code": "HR",
+      "zh": "克罗地亚",
+      "en": "Croatia",
+      "ja": "クロアチア",
+      "ko": "크로아티아",
+      "zht": "克羅埃西亞",
+      "continent": "europe"
+     },
+     {
+      "code": "CU",
+      "zh": "古巴",
+      "en": "Cuba",
+      "ja": "キューバ",
+      "ko": "쿠바",
+      "zht": null,
+      "continent": "north-america"
+     },
+     {
+      "code": "CY",
+      "zh": "塞浦路斯",
+      "en": "Cyprus",
+      "ja": "キプロス",
+      "ko": "키프로스",
+      "zht": "賽普勒斯",
+      "continent": "europe"
+     },
+     {
+      "code": "CZ",
+      "zh": "捷克",
+      "en": "Czechia",
+      "ja": "チェコ",
+      "ko": "체코",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "CD",
+      "zh": "刚果（金）",
+      "en": "Democratic Republic of the Congo",
+      "ja": "コンゴ民主共和国",
+      "ko": "콩고 민주 공화국",
+      "zht": "剛果（金夏沙）",
+      "continent": "africa"
+     },
+     {
+      "code": "DK",
+      "zh": "丹麦",
+      "en": "Denmark",
+      "ja": "デンマーク",
+      "ko": "덴마크",
+      "zht": "丹麥",
+      "continent": "europe"
+     },
+     {
+      "code": "DJ",
+      "zh": "吉布提",
+      "en": "Djibouti",
+      "ja": "ジブチ",
+      "ko": "지부티",
+      "zht": "吉布地",
+      "continent": "africa"
+     },
+     {
+      "code": "DM",
+      "zh": "多米尼克",
+      "en": "Dominica",
+      "ja": "ドミニカ国",
+      "ko": "도미니카",
+      "zht": null,
+      "continent": "north-america"
+     },
+     {
+      "code": "DO",
+      "zh": "多米尼加",
+      "en": "Dominican Republic",
+      "ja": "ドミニカ共和国",
+      "ko": "도미니카 공화국",
+      "zht": "多明尼加",
+      "continent": "north-america"
+     },
+     {
+      "code": "EC",
+      "zh": "厄瓜多尔",
+      "en": "Ecuador",
+      "ja": "エクアドル",
+      "ko": "에콰도르",
+      "zht": "厄瓜多",
+      "continent": "south-america"
+     },
+     {
+      "code": "EG",
+      "zh": "埃及",
+      "en": "Egypt",
+      "ja": "エジプト",
+      "ko": "이집트",
+      "zht": null,
+      "continent": "africa"
+     },
+     {
+      "code": "SV",
+      "zh": "萨尔瓦多",
+      "en": "El Salvador",
+      "ja": "エルサルバドル",
+      "ko": "엘살바도르",
+      "zht": "薩爾瓦多",
+      "continent": "north-america"
+     },
+     {
+      "code": "GQ",
+      "zh": "赤道几内亚",
+      "en": "Equatorial Guinea",
+      "ja": "赤道ギニア",
+      "ko": "적도 기니",
+      "zht": "赤道幾內亞",
+      "continent": "africa"
+     },
+     {
+      "code": "ER",
+      "zh": "厄立特里亚",
+      "en": "Eritrea",
+      "ja": "エリトリア",
+      "ko": "에리트리아",
+      "zht": "厄利垂亞",
+      "continent": "africa"
+     },
+     {
+      "code": "EE",
+      "zh": "爱沙尼亚",
+      "en": "Estonia",
+      "ja": "エストニア",
+      "ko": "에스토니아",
+      "zht": "愛沙尼亞",
+      "continent": "europe"
+     },
+     {
+      "code": "SZ",
+      "zh": "斯威士兰",
+      "en": "Eswatini",
+      "ja": "エスワティニ",
+      "ko": "에스와티니",
+      "zht": "史瓦帝尼",
+      "continent": "africa"
+     },
+     {
+      "code": "ET",
+      "zh": "埃塞俄比亚",
+      "en": "Ethiopia",
+      "ja": "エチオピア",
+      "ko": "에티오피아",
+      "zht": "衣索比亞",
+      "continent": "africa"
+     },
+     {
+      "code": "FO",
+      "zh": "法罗群岛",
+      "en": "Faroe Islands",
+      "ja": "フェロー諸島",
+      "ko": "페로 제도",
+      "zht": "法羅群島",
+      "continent": "europe"
+     },
+     {
+      "code": "FJ",
+      "zh": "斐济",
+      "en": "Fiji",
+      "ja": "フィジー",
+      "ko": "피지",
+      "zht": "斐濟",
+      "continent": "oceania"
+     },
+     {
+      "code": "FI",
+      "zh": "芬兰",
+      "en": "Finland",
+      "ja": "フィンランド",
+      "ko": "핀란드",
+      "zht": "芬蘭",
+      "continent": "europe"
+     },
+     {
+      "code": "FR",
+      "zh": "法国",
+      "en": "France",
+      "ja": "フランス",
+      "ko": "프랑스",
+      "zht": "法國",
+      "continent": "europe"
+     },
+     {
+      "code": "GA",
+      "zh": "加蓬",
+      "en": "Gabon",
+      "ja": "ガボン",
+      "ko": "가봉",
+      "zht": "加彭",
+      "continent": "africa"
+     },
+     {
+      "code": "GM",
+      "zh": "冈比亚",
+      "en": "Gambia",
+      "ja": "ガンビア",
+      "ko": "감비아",
+      "zht": "甘比亞",
+      "continent": "africa"
+     },
+     {
+      "code": "GE",
+      "zh": "格鲁吉亚",
+      "en": "Georgia",
+      "ja": "ジョージア",
+      "ko": "조지아",
+      "zht": "喬治亞",
+      "continent": "europe"
+     },
+     {
+      "code": "DE",
+      "zh": "德国",
+      "en": "Germany",
+      "ja": "ドイツ",
+      "ko": "독일",
+      "zht": "德國",
+      "continent": "europe"
+     },
+     {
+      "code": "GH",
+      "zh": "加纳",
+      "en": "Ghana",
+      "ja": "ガーナ",
+      "ko": "가나",
+      "zht": "迦納",
+      "continent": "africa"
+     },
+     {
+      "code": "GR",
+      "zh": "希腊",
+      "en": "Greece",
+      "ja": "ギリシャ",
+      "ko": "그리스",
+      "zht": "希臘",
+      "continent": "europe"
+     },
+     {
+      "code": "GL",
+      "zh": "格陵兰",
+      "en": "Greenland",
+      "ja": "グリーンランド",
+      "ko": "그린란드",
+      "zht": "格陵蘭",
+      "continent": "europe"
+     },
+     {
+      "code": "GD",
+      "zh": "格林纳达",
+      "en": "Grenada",
+      "ja": "グレナダ",
+      "ko": "그레나다",
+      "zht": "格瑞那達",
+      "continent": "north-america"
+     },
+     {
+      "code": "GT",
+      "zh": "危地马拉",
+      "en": "Guatemala",
+      "ja": "グアテマラ",
+      "ko": "과테말라",
+      "zht": "瓜地馬拉",
+      "continent": "north-america"
+     },
+     {
+      "code": "GG",
+      "zh": "根西岛",
+      "en": "Guernsey",
+      "ja": "ガーンジー",
+      "ko": "건지",
+      "zht": "根西島",
+      "continent": "europe"
+     },
+     {
+      "code": "GN",
+      "zh": "几内亚",
+      "en": "Guinea",
+      "ja": "ギニア",
+      "ko": "기니",
+      "zht": "幾內亞",
+      "continent": "africa"
+     },
+     {
+      "code": "GW",
+      "zh": "几内亚比绍",
+      "en": "Guinea-Bissau",
+      "ja": "ギニアビサウ",
+      "ko": "기니비사우",
+      "zht": "幾內亞比索",
+      "continent": "africa"
+     },
+     {
+      "code": "GY",
+      "zh": "圭亚那",
+      "en": "Guyana",
+      "ja": "ガイアナ",
+      "ko": "가이아나",
+      "zht": "蓋亞那",
+      "continent": "south-america"
+     },
+     {
+      "code": "HT",
+      "zh": "海地",
+      "en": "Haiti",
+      "ja": "ハイチ",
+      "ko": "아이티",
+      "zht": null,
+      "continent": "north-america"
+     },
+     {
+      "code": "HN",
+      "zh": "洪都拉斯",
+      "en": "Honduras",
+      "ja": "ホンジュラス",
+      "ko": "온두라스",
+      "zht": "宏都拉斯",
+      "continent": "north-america"
+     },
+     {
+      "code": "HU",
+      "zh": "匈牙利",
+      "en": "Hungary",
+      "ja": "ハンガリー",
+      "ko": "헝가리",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "IS",
+      "zh": "冰岛",
+      "en": "Iceland",
+      "ja": "アイスランド",
+      "ko": "아이슬란드",
+      "zht": "冰島",
+      "continent": "europe"
+     },
+     {
+      "code": "IN",
+      "zh": "印度",
+      "en": "India",
+      "ja": "インド",
+      "ko": "인도",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "ID",
+      "zh": "印度尼西亚",
+      "en": "Indonesia",
+      "ja": "インドネシア",
+      "ko": "인도네시아",
+      "zht": "印尼",
+      "continent": "asia"
+     },
+     {
+      "code": "IR",
+      "zh": "伊朗",
+      "en": "Iran",
+      "ja": "イラン",
+      "ko": "이란",
+      "zht": null,
+      "continent": "middle-east"
+     },
+     {
+      "code": "IQ",
+      "zh": "伊拉克",
+      "en": "Iraq",
+      "ja": "イラク",
+      "ko": "이라크",
+      "zht": null,
+      "continent": "middle-east"
+     },
+     {
+      "code": "IE",
+      "zh": "爱尔兰",
+      "en": "Ireland",
+      "ja": "アイルランド",
+      "ko": "아일랜드",
+      "zht": "愛爾蘭",
+      "continent": "europe"
+     },
+     {
+      "code": "IM",
+      "zh": "马恩岛",
+      "en": "Isle of Man",
+      "ja": "マン島",
+      "ko": "맨섬",
+      "zht": "曼島",
+      "continent": "europe"
+     },
+     {
+      "code": "IL",
+      "zh": "以色列",
+      "en": "Israel",
+      "ja": "イスラエル",
+      "ko": "이스라엘",
+      "zht": null,
+      "continent": "middle-east"
+     },
+     {
+      "code": "IT",
+      "zh": "意大利",
+      "en": "Italy",
+      "ja": "イタリア",
+      "ko": "이탈리아",
+      "zht": "義大利",
+      "continent": "europe"
+     },
+     {
+      "code": "JM",
+      "zh": "牙买加",
+      "en": "Jamaica",
+      "ja": "ジャマイカ",
+      "ko": "자메이카",
+      "zht": "牙買加",
+      "continent": "north-america"
+     },
+     {
+      "code": "JE",
+      "zh": "泽西岛",
+      "en": "Jersey",
+      "ja": "ジャージー",
+      "ko": "저지",
+      "zht": "澤西島",
+      "continent": "europe"
+     },
+     {
+      "code": "JO",
+      "zh": "约旦",
+      "en": "Jordan",
+      "ja": "ヨルダン",
+      "ko": "요르단",
+      "zht": "約旦",
+      "continent": "middle-east"
+     },
+     {
+      "code": "KZ",
+      "zh": "哈萨克斯坦",
+      "en": "Kazakhstan",
+      "ja": "カザフスタン",
+      "ko": "카자흐스탄",
+      "zht": "哈薩克",
+      "continent": "asia"
+     },
+     {
+      "code": "KE",
+      "zh": "肯尼亚",
+      "en": "Kenya",
+      "ja": "ケニア",
+      "ko": "케냐",
+      "zht": "肯亞",
+      "continent": "africa"
+     },
+     {
+      "code": "KI",
+      "zh": "基里巴斯",
+      "en": "Kiribati",
+      "ja": "キリバス",
+      "ko": "키리바시",
+      "zht": "吉里巴斯",
+      "continent": "oceania"
+     },
+     {
+      "code": "XK",
+      "zh": "科索沃",
+      "en": "Kosovo",
+      "ja": "コソボ",
+      "ko": "코소보",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "KW",
+      "zh": "科威特",
+      "en": "Kuwait",
+      "ja": "クウェート",
+      "ko": "쿠웨이트",
+      "zht": null,
+      "continent": "middle-east"
+     },
+     {
+      "code": "KG",
+      "zh": "吉尔吉斯斯坦",
+      "en": "Kyrgyzstan",
+      "ja": "キルギス",
+      "ko": "키르기스스탄",
+      "zht": "吉爾吉斯",
+      "continent": "asia"
+     },
+     {
+      "code": "LA",
+      "zh": "老挝",
+      "en": "Laos",
+      "ja": "ラオス",
+      "ko": "라오스",
+      "zht": "寮國",
+      "continent": "asia"
+     },
+     {
+      "code": "LV",
+      "zh": "拉脱维亚",
+      "en": "Latvia",
+      "ja": "ラトビア",
+      "ko": "라트비아",
+      "zht": "拉脫維亞",
+      "continent": "europe"
+     },
+     {
+      "code": "LB",
+      "zh": "黎巴嫩",
+      "en": "Lebanon",
+      "ja": "レバノン",
+      "ko": "레바논",
+      "zht": null,
+      "continent": "middle-east"
+     },
+     {
+      "code": "LS",
+      "zh": "莱索托",
+      "en": "Lesotho",
+      "ja": "レソト",
+      "ko": "레소토",
+      "zht": "賴索托",
+      "continent": "africa"
+     },
+     {
+      "code": "LR",
+      "zh": "利比里亚",
+      "en": "Liberia",
+      "ja": "リベリア",
+      "ko": "라이베리아",
+      "zht": "賴比瑞亞",
+      "continent": "africa"
+     },
+     {
+      "code": "LY",
+      "zh": "利比亚",
+      "en": "Libya",
+      "ja": "リビア",
+      "ko": "리비아",
+      "zht": "利比亞",
+      "continent": "africa"
+     },
+     {
+      "code": "LI",
+      "zh": "列支敦士登",
+      "en": "Liechtenstein",
+      "ja": "リヒテンシュタイン",
+      "ko": "리히텐슈타인",
+      "zht": "列支敦斯登",
+      "continent": "europe"
+     },
+     {
+      "code": "LT",
+      "zh": "立陶宛",
+      "en": "Lithuania",
+      "ja": "リトアニア",
+      "ko": "리투아니아",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "LU",
+      "zh": "卢森堡",
+      "en": "Luxembourg",
+      "ja": "ルクセンブルク",
+      "ko": "룩셈부르크",
+      "zht": "盧森堡",
+      "continent": "europe"
+     },
+     {
+      "code": "MG",
+      "zh": "马达加斯加",
+      "en": "Madagascar",
+      "ja": "マダガスカル",
+      "ko": "마다가스카르",
+      "zht": "馬達加斯加",
+      "continent": "africa"
+     },
+     {
+      "code": "MW",
+      "zh": "马拉维",
+      "en": "Malawi",
+      "ja": "マラウイ",
+      "ko": "말라위",
+      "zht": "馬拉威",
+      "continent": "africa"
+     },
+     {
+      "code": "MY",
+      "zh": "马来西亚",
+      "en": "Malaysia",
+      "ja": "マレーシア",
+      "ko": "말레이시아",
+      "zht": "馬來西亞",
+      "continent": "asia"
+     },
+     {
+      "code": "MV",
+      "zh": "马尔代夫",
+      "en": "Maldives",
+      "ja": "モルディブ",
+      "ko": "몰디브",
+      "zht": "馬爾地夫",
+      "continent": "asia"
+     },
+     {
+      "code": "ML",
+      "zh": "马里",
+      "en": "Mali",
+      "ja": "マリ",
+      "ko": "말리",
+      "zht": "馬利",
+      "continent": "africa"
+     },
+     {
+      "code": "MT",
+      "zh": "马耳他",
+      "en": "Malta",
+      "ja": "マルタ",
+      "ko": "몰타",
+      "zht": "馬爾他",
+      "continent": "europe"
+     },
+     {
+      "code": "MH",
+      "zh": "马绍尔群岛",
+      "en": "Marshall Islands",
+      "ja": "マーシャル諸島",
+      "ko": "마셜 제도",
+      "zht": "馬紹爾群島",
+      "continent": "oceania"
+     },
+     {
+      "code": "MR",
+      "zh": "毛里塔尼亚",
+      "en": "Mauritania",
+      "ja": "モーリタニア",
+      "ko": "모리타니",
+      "zht": "茅利塔尼亞",
+      "continent": "africa"
+     },
+     {
+      "code": "MU",
+      "zh": "毛里求斯",
+      "en": "Mauritius",
+      "ja": "モーリシャス",
+      "ko": "모리셔스",
+      "zht": "模里西斯",
+      "continent": "africa"
+     },
+     {
+      "code": "MX",
+      "zh": "墨西哥",
+      "en": "Mexico",
+      "ja": "メキシコ",
+      "ko": "멕시코",
+      "zht": null,
+      "continent": "north-america"
+     },
+     {
+      "code": "FM",
+      "zh": "密克罗尼西亚",
+      "en": "Micronesia",
+      "ja": "ミクロネシア連邦",
+      "ko": "미크로네시아",
+      "zht": "密克羅尼西亞",
+      "continent": "oceania"
+     },
+     {
+      "code": "MD",
+      "zh": "摩尔多瓦",
+      "en": "Moldova",
+      "ja": "モルドバ",
+      "ko": "몰도바",
+      "zht": "摩爾多瓦",
+      "continent": "europe"
+     },
+     {
+      "code": "MC",
+      "zh": "摩纳哥",
+      "en": "Monaco",
+      "ja": "モナコ",
+      "ko": "모나코",
+      "zht": "摩納哥",
+      "continent": "europe"
+     },
+     {
+      "code": "MN",
+      "zh": "蒙古",
+      "en": "Mongolia",
+      "ja": "モンゴル",
+      "ko": "몽골",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "ME",
+      "zh": "黑山",
+      "en": "Montenegro",
+      "ja": "モンテネグロ",
+      "ko": "몬테네그로",
+      "zht": "蒙特內哥羅",
+      "continent": "europe"
+     },
+     {
+      "code": "MA",
+      "zh": "摩洛哥",
+      "en": "Morocco",
+      "ja": "モロッコ",
+      "ko": "모로코",
+      "zht": null,
+      "continent": "africa"
+     },
+     {
+      "code": "MZ",
+      "zh": "莫桑比克",
+      "en": "Mozambique",
+      "ja": "モザンビーク",
+      "ko": "모잠비크",
+      "zht": "莫三比克",
+      "continent": "africa"
+     },
+     {
+      "code": "MM",
+      "zh": "缅甸",
+      "en": "Myanmar",
+      "ja": "ミャンマー",
+      "ko": "미얀마",
+      "zht": "緬甸",
+      "continent": "asia"
+     },
+     {
+      "code": "NA",
+      "zh": "纳米比亚",
+      "en": "Namibia",
+      "ja": "ナミビア",
+      "ko": "나미비아",
+      "zht": "納米比亞",
+      "continent": "africa"
+     },
+     {
+      "code": "NR",
+      "zh": "瑙鲁",
+      "en": "Nauru",
+      "ja": "ナウル",
+      "ko": "나우루",
+      "zht": "諾魯",
+      "continent": "oceania"
+     },
+     {
+      "code": "NP",
+      "zh": "尼泊尔",
+      "en": "Nepal",
+      "ja": "ネパール",
+      "ko": "네팔",
+      "zht": "尼泊爾",
+      "continent": "asia"
+     },
+     {
+      "code": "NL",
+      "zh": "荷兰",
+      "en": "Netherlands",
+      "ja": "オランダ",
+      "ko": "네덜란드",
+      "zht": "荷蘭",
+      "continent": "europe"
+     },
+     {
+      "code": "NZ",
+      "zh": "新西兰",
+      "en": "New Zealand",
+      "ja": "ニュージーランド",
+      "ko": "뉴질랜드",
+      "zht": "紐西蘭",
+      "continent": "oceania"
+     },
+     {
+      "code": "NI",
+      "zh": "尼加拉瓜",
+      "en": "Nicaragua",
+      "ja": "ニカラグア",
+      "ko": "니카라과",
+      "zht": null,
+      "continent": "north-america"
+     },
+     {
+      "code": "NE",
+      "zh": "尼日尔",
+      "en": "Niger",
+      "ja": "ニジェール",
+      "ko": "니제르",
+      "zht": "尼日",
+      "continent": "africa"
+     },
+     {
+      "code": "NG",
+      "zh": "尼日利亚",
+      "en": "Nigeria",
+      "ja": "ナイジェリア",
+      "ko": "나이지리아",
+      "zht": "奈及利亞",
+      "continent": "africa"
+     },
+     {
+      "code": "KP",
+      "zh": "朝鲜",
+      "en": "North Korea",
+      "ja": "北朝鮮",
+      "ko": "북한",
+      "zht": "北韓",
+      "continent": "asia"
+     },
+     {
+      "code": "MK",
+      "zh": "北马其顿",
+      "en": "North Macedonia",
+      "ja": "北マケドニア",
+      "ko": "북마케도니아",
+      "zht": "北馬其頓",
+      "continent": "europe"
+     },
+     {
+      "code": "NO",
+      "zh": "挪威",
+      "en": "Norway",
+      "ja": "ノルウェー",
+      "ko": "노르웨이",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "OM",
+      "zh": "阿曼",
+      "en": "Oman",
+      "ja": "オマーン",
+      "ko": "오만",
+      "zht": null,
+      "continent": "middle-east"
+     },
+     {
+      "code": "PK",
+      "zh": "巴基斯坦",
+      "en": "Pakistan",
+      "ja": "パキスタン",
+      "ko": "파키스탄",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "PW",
+      "zh": "帕劳",
+      "en": "Palau",
+      "ja": "パラオ",
+      "ko": "팔라우",
+      "zht": "帛琉",
+      "continent": "oceania"
+     },
+     {
+      "code": "PS",
+      "zh": "巴勒斯坦",
+      "en": "Palestine",
+      "ja": "パレスチナ自治区",
+      "ko": "팔레스타인",
+      "zht": null,
+      "continent": "middle-east"
+     },
+     {
+      "code": "PA",
+      "zh": "巴拿马",
+      "en": "Panama",
+      "ja": "パナマ",
+      "ko": "파나마",
+      "zht": "巴拿馬",
+      "continent": "north-america"
+     },
+     {
+      "code": "PG",
+      "zh": "巴布亚新几内亚",
+      "en": "Papua New Guinea",
+      "ja": "パプアニューギニア",
+      "ko": "파푸아뉴기니",
+      "zht": "巴布亞紐幾內亞",
+      "continent": "oceania"
+     },
+     {
+      "code": "PY",
+      "zh": "巴拉圭",
+      "en": "Paraguay",
+      "ja": "パラグアイ",
+      "ko": "파라과이",
+      "zht": null,
+      "continent": "south-america"
+     },
+     {
+      "code": "PE",
+      "zh": "秘鲁",
+      "en": "Peru",
+      "ja": "ペルー",
+      "ko": "페루",
+      "zht": "秘魯",
+      "continent": "south-america"
+     },
+     {
+      "code": "PH",
+      "zh": "菲律宾",
+      "en": "Philippines",
+      "ja": "フィリピン",
+      "ko": "필리핀",
+      "zht": "菲律賓",
+      "continent": "asia"
+     },
+     {
+      "code": "PL",
+      "zh": "波兰",
+      "en": "Poland",
+      "ja": "ポーランド",
+      "ko": "폴란드",
+      "zht": "波蘭",
+      "continent": "europe"
+     },
+     {
+      "code": "PT",
+      "zh": "葡萄牙",
+      "en": "Portugal",
+      "ja": "ポルトガル",
+      "ko": "포르투갈",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "PR",
+      "zh": "波多黎各",
+      "en": "Puerto Rico",
+      "ja": "プエルトリコ",
+      "ko": "푸에르토리코",
+      "zht": null,
+      "continent": "north-america"
+     },
+     {
+      "code": "QA",
+      "zh": "卡塔尔",
+      "en": "Qatar",
+      "ja": "カタール",
+      "ko": "카타르",
+      "zht": "卡達",
+      "continent": "middle-east"
+     },
+     {
+      "code": "CG",
+      "zh": "刚果（布）",
+      "en": "Republic of the Congo",
+      "ja": "コンゴ共和国",
+      "ko": "콩고 공화국",
+      "zht": "剛果（布拉薩）",
+      "continent": "africa"
+     },
+     {
+      "code": "RO",
+      "zh": "罗马尼亚",
+      "en": "Romania",
+      "ja": "ルーマニア",
+      "ko": "루마니아",
+      "zht": "羅馬尼亞",
+      "continent": "europe"
+     },
+     {
+      "code": "RU",
+      "zh": "俄罗斯",
+      "en": "Russia",
+      "ja": "ロシア",
+      "ko": "러시아",
+      "zht": "俄羅斯",
+      "continent": "europe"
+     },
+     {
+      "code": "RW",
+      "zh": "卢旺达",
+      "en": "Rwanda",
+      "ja": "ルワンダ",
+      "ko": "르완다",
+      "zht": "盧安達",
+      "continent": "africa"
+     },
+     {
+      "code": "KN",
+      "zh": "圣基茨和尼维斯",
+      "en": "Saint Kitts and Nevis",
+      "ja": "セントクリストファー・ネーヴィス",
+      "ko": "세인트키츠 네비스",
+      "zht": "聖克里斯多福及尼維斯",
+      "continent": "north-america"
+     },
+     {
+      "code": "LC",
+      "zh": "圣卢西亚",
+      "en": "Saint Lucia",
+      "ja": "セントルシア",
+      "ko": "세인트루시아",
+      "zht": "聖露西亞",
+      "continent": "north-america"
+     },
+     {
+      "code": "VC",
+      "zh": "圣文森特和格林纳丁斯",
+      "en": "Saint Vincent and the Grenadines",
+      "ja": "セントビンセント及びグレナディーン諸島",
+      "ko": "세인트빈센트그레나딘",
+      "zht": "聖文森及格瑞那丁",
+      "continent": "north-america"
+     },
+     {
+      "code": "WS",
+      "zh": "萨摩亚",
+      "en": "Samoa",
+      "ja": "サモア",
+      "ko": "사모아",
+      "zht": "薩摩亞",
+      "continent": "oceania"
+     },
+     {
+      "code": "SM",
+      "zh": "圣马力诺",
+      "en": "San Marino",
+      "ja": "サンマリノ",
+      "ko": "산마리노",
+      "zht": "聖馬利諾",
+      "continent": "europe"
+     },
+     {
+      "code": "ST",
+      "zh": "圣多美和普林西比",
+      "en": "São Tomé and Príncipe",
+      "ja": "サントメ・プリンシペ",
+      "ko": "상투메 프린시페",
+      "zht": "聖多美普林西比",
+      "continent": "africa"
+     },
+     {
+      "code": "SA",
+      "zh": "沙特阿拉伯",
+      "en": "Saudi Arabia",
+      "ja": "サウジアラビア",
+      "ko": "사우디아라비아",
+      "zht": "沙烏地阿拉伯",
+      "continent": "middle-east"
+     },
+     {
+      "code": "SN",
+      "zh": "塞内加尔",
+      "en": "Senegal",
+      "ja": "セネガル",
+      "ko": "세네갈",
+      "zht": "塞內加爾",
+      "continent": "africa"
+     },
+     {
+      "code": "RS",
+      "zh": "塞尔维亚",
+      "en": "Serbia",
+      "ja": "セルビア",
+      "ko": "세르비아",
+      "zht": "塞爾維亞",
+      "continent": "europe"
+     },
+     {
+      "code": "SC",
+      "zh": "塞舌尔",
+      "en": "Seychelles",
+      "ja": "セーシェル",
+      "ko": "세이셸",
+      "zht": "塞席爾",
+      "continent": "africa"
+     },
+     {
+      "code": "SL",
+      "zh": "塞拉利昂",
+      "en": "Sierra Leone",
+      "ja": "シエラレオネ",
+      "ko": "시에라리온",
+      "zht": "獅子山共和國",
+      "continent": "africa"
+     },
+     {
+      "code": "SK",
+      "zh": "斯洛伐克",
+      "en": "Slovakia",
+      "ja": "スロバキア",
+      "ko": "슬로바키아",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "SI",
+      "zh": "斯洛文尼亚",
+      "en": "Slovenia",
+      "ja": "スロベニア",
+      "ko": "슬로베니아",
+      "zht": "斯洛維尼亞",
+      "continent": "europe"
+     },
+     {
+      "code": "SB",
+      "zh": "所罗门群岛",
+      "en": "Solomon Islands",
+      "ja": "ソロモン諸島",
+      "ko": "솔로몬 제도",
+      "zht": "索羅門群島",
+      "continent": "oceania"
+     },
+     {
+      "code": "SO",
+      "zh": "索马里",
+      "en": "Somalia",
+      "ja": "ソマリア",
+      "ko": "소말리아",
+      "zht": "索馬利亞",
+      "continent": "africa"
+     },
+     {
+      "code": "ZA",
+      "zh": "南非",
+      "en": "South Africa",
+      "ja": "南アフリカ",
+      "ko": "남아프리카 공화국",
+      "zht": null,
+      "continent": "africa"
+     },
+     {
+      "code": "SS",
+      "zh": "南苏丹",
+      "en": "South Sudan",
+      "ja": "南スーダン",
+      "ko": "남수단",
+      "zht": "南蘇丹",
+      "continent": "africa"
+     },
+     {
+      "code": "ES",
+      "zh": "西班牙",
+      "en": "Spain",
+      "ja": "スペイン",
+      "ko": "스페인",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "LK",
+      "zh": "斯里兰卡",
+      "en": "Sri Lanka",
+      "ja": "スリランカ",
+      "ko": "스리랑카",
+      "zht": "斯里蘭卡",
+      "continent": "asia"
+     },
+     {
+      "code": "SD",
+      "zh": "苏丹",
+      "en": "Sudan",
+      "ja": "スーダン",
+      "ko": "수단",
+      "zht": "蘇丹",
+      "continent": "africa"
+     },
+     {
+      "code": "SR",
+      "zh": "苏里南",
+      "en": "Suriname",
+      "ja": "スリナム",
+      "ko": "수리남",
+      "zht": "蘇利南",
+      "continent": "south-america"
+     },
+     {
+      "code": "SE",
+      "zh": "瑞典",
+      "en": "Sweden",
+      "ja": "スウェーデン",
+      "ko": "스웨덴",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "CH",
+      "zh": "瑞士",
+      "en": "Switzerland",
+      "ja": "スイス",
+      "ko": "스위스",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "SY",
+      "zh": "叙利亚",
+      "en": "Syria",
+      "ja": "シリア",
+      "ko": "시리아",
+      "zht": "敘利亞",
+      "continent": "middle-east"
+     },
+     {
+      "code": "TJ",
+      "zh": "塔吉克斯坦",
+      "en": "Tajikistan",
+      "ja": "タジキスタン",
+      "ko": "타지키스탄",
+      "zht": "塔吉克",
+      "continent": "asia"
+     },
+     {
+      "code": "TZ",
+      "zh": "坦桑尼亚",
+      "en": "Tanzania",
+      "ja": "タンザニア",
+      "ko": "탄자니아",
+      "zht": "坦尚尼亞",
+      "continent": "africa"
+     },
+     {
+      "code": "TH",
+      "zh": "泰国",
+      "en": "Thailand",
+      "ja": "タイ",
+      "ko": "태국",
+      "zht": "泰國",
+      "continent": "asia"
+     },
+     {
+      "code": "TL",
+      "zh": "东帝汶",
+      "en": "Timor-Leste",
+      "ja": "東ティモール",
+      "ko": "동티모르",
+      "zht": "東帝汶",
+      "continent": "asia"
+     },
+     {
+      "code": "TG",
+      "zh": "多哥",
+      "en": "Togo",
+      "ja": "トーゴ",
+      "ko": "토고",
+      "zht": null,
+      "continent": "africa"
+     },
+     {
+      "code": "TO",
+      "zh": "汤加",
+      "en": "Tonga",
+      "ja": "トンガ",
+      "ko": "통가",
+      "zht": "東加",
+      "continent": "oceania"
+     },
+     {
+      "code": "TT",
+      "zh": "特立尼达和多巴哥",
+      "en": "Trinidad and Tobago",
+      "ja": "トリニダード・トバゴ",
+      "ko": "트리니다드 토바고",
+      "zht": "千里達及托巴哥",
+      "continent": "north-america"
+     },
+     {
+      "code": "TN",
+      "zh": "突尼斯",
+      "en": "Tunisia",
+      "ja": "チュニジア",
+      "ko": "튀니지",
+      "zht": "突尼西亞",
+      "continent": "africa"
+     },
+     {
+      "code": "TM",
+      "zh": "土库曼斯坦",
+      "en": "Turkmenistan",
+      "ja": "トルクメニスタン",
+      "ko": "투르크메니스탄",
+      "zht": "土庫曼",
+      "continent": "asia"
+     },
+     {
+      "code": "TV",
+      "zh": "图瓦卢",
+      "en": "Tuvalu",
+      "ja": "ツバル",
+      "ko": "투발루",
+      "zht": "吐瓦魯",
+      "continent": "oceania"
+     },
+     {
+      "code": "TR",
+      "zh": "土耳其",
+      "en": "Türkiye",
+      "ja": "トルコ",
+      "ko": "튀르키예",
+      "zht": null,
+      "continent": "europe"
+     },
+     {
+      "code": "UG",
+      "zh": "乌干达",
+      "en": "Uganda",
+      "ja": "ウガンダ",
+      "ko": "우간다",
+      "zht": "烏干達",
+      "continent": "africa"
+     },
+     {
+      "code": "UA",
+      "zh": "乌克兰",
+      "en": "Ukraine",
+      "ja": "ウクライナ",
+      "ko": "우크라이나",
+      "zht": "烏克蘭",
+      "continent": "europe"
+     },
+     {
+      "code": "AE",
+      "zh": "阿联酋",
+      "en": "United Arab Emirates",
+      "ja": "アラブ首長国連邦",
+      "ko": "아랍에미리트",
+      "zht": "阿聯酋",
+      "continent": "middle-east"
+     },
+     {
+      "code": "UY",
+      "zh": "乌拉圭",
+      "en": "Uruguay",
+      "ja": "ウルグアイ",
+      "ko": "우루과이",
+      "zht": "烏拉圭",
+      "continent": "south-america"
+     },
+     {
+      "code": "UZ",
+      "zh": "乌兹别克斯坦",
+      "en": "Uzbekistan",
+      "ja": "ウズベキスタン",
+      "ko": "우즈베키스탄",
+      "zht": "烏茲別克",
+      "continent": "asia"
+     },
+     {
+      "code": "VU",
+      "zh": "瓦努阿图",
+      "en": "Vanuatu",
+      "ja": "バヌアツ",
+      "ko": "바누아투",
+      "zht": "萬那杜",
+      "continent": "oceania"
+     },
+     {
+      "code": "VA",
+      "zh": "梵蒂冈",
+      "en": "Vatican City",
+      "ja": "バチカン市国",
+      "ko": "바티칸 시국",
+      "zht": "梵蒂岡",
+      "continent": "europe"
+     },
+     {
+      "code": "VE",
+      "zh": "委内瑞拉",
+      "en": "Venezuela",
+      "ja": "ベネズエラ",
+      "ko": "베네수엘라",
+      "zht": "委內瑞拉",
+      "continent": "south-america"
+     },
+     {
+      "code": "VN",
+      "zh": "越南",
+      "en": "Vietnam",
+      "ja": "ベトナム",
+      "ko": "베트남",
+      "zht": null,
+      "continent": "asia"
+     },
+     {
+      "code": "YE",
+      "zh": "也门",
+      "en": "Yemen",
+      "ja": "イエメン",
+      "ko": "예멘",
+      "zht": "葉門",
+      "continent": "middle-east"
+     },
+     {
+      "code": "ZM",
+      "zh": "赞比亚",
+      "en": "Zambia",
+      "ja": "ザンビア",
+      "ko": "잠비아",
+      "zht": "尚比亞",
+      "continent": "africa"
+     },
+     {
+      "code": "ZW",
+      "zh": "津巴布韦",
+      "en": "Zimbabwe",
+      "ja": "ジンバブエ",
+      "ko": "짐바브웨",
+      "zht": "辛巴威",
+      "continent": "africa"
+     }
+    ],
+    "networks": [
+     {
+      "slug": "visa",
+      "zh": "Visa",
+      "en": "Visa",
+      "ja": null,
+      "ko": null,
+      "zht": null
+     },
+     {
+      "slug": "mastercard",
+      "zh": "万事达卡",
+      "en": "Mastercard",
+      "ja": null,
+      "ko": null,
+      "zht": "萬事達卡"
+     },
+     {
+      "slug": "unionpay",
+      "zh": "银联",
+      "en": "UnionPay",
+      "ja": "UnionPay（銀聯）",
+      "ko": null,
+      "zht": "銀聯"
+     },
+     {
+      "slug": "amex",
+      "zh": "美国运通",
+      "en": "American Express",
+      "ja": "アメリカン・エキスプレス",
+      "ko": null,
+      "zht": "美國運通"
+     },
+     {
+      "slug": "jcb",
+      "zh": "JCB",
+      "en": "JCB",
+      "ja": null,
+      "ko": null,
+      "zht": null
+     },
+     {
+      "slug": "discover",
+      "zh": "发现卡",
+      "en": "Discover",
+      "ja": "Discover（ディスカバー）",
+      "ko": null,
+      "zht": "Discover"
+     },
+     {
+      "slug": "diners",
+      "zh": "大来卡",
+      "en": "Diners Club",
+      "ja": "ダイナースクラブ",
+      "ko": null,
+      "zht": "大來卡"
+     },
+     {
+      "slug": "maestro",
+      "zh": "Maestro",
+      "en": "Maestro",
+      "ja": null,
+      "ko": null,
+      "zht": null
+     },
+     {
+      "slug": "bancontact",
+      "zh": "Bancontact（比利时）",
+      "en": "Bancontact",
+      "ja": "Bancontact（ベルギー）",
+      "ko": "Bancontact(벨기에)",
+      "zht": "Bancontact（比利時）"
+     },
+     {
+      "slug": "cartes-bancaires",
+      "zh": "CB 卡（法国）",
+      "en": "Cartes Bancaires (CB)",
+      "ja": "Cartes Bancaires（フランス）",
+      "ko": "Cartes Bancaires(프랑스)",
+      "zht": "CB 卡（法國）"
+     },
+     {
+      "slug": "docomo-id",
+      "zh": "iD（日本）",
+      "en": "iD (NTT DOCOMO)",
+      "ja": "iD（アイディ）",
+      "ko": "iD(일본)",
+      "zht": null
+     },
+     {
+      "slug": "eftpos",
+      "zh": "eftpos（澳大利亚）",
+      "en": "eftpos (Australia)",
+      "ja": "eftpos（オーストラリア）",
+      "ko": "eftpos(호주)",
+      "zht": "eftpos（澳洲）"
+     },
+     {
+      "slug": "elo",
+      "zh": "Elo（巴西）",
+      "en": "Elo",
+      "ja": "Elo（ブラジル）",
+      "ko": "Elo(브라질)",
+      "zht": null
+     },
+     {
+      "slug": "girocard",
+      "zh": "girocard（德国）",
+      "en": "girocard",
+      "ja": "girocard（ドイツ）",
+      "ko": "girocard(독일)",
+      "zht": "girocard（德國）"
+     },
+     {
+      "slug": "interac",
+      "zh": "Interac（加拿大）",
+      "en": "Interac",
+      "ja": "Interac（カナダ）",
+      "ko": "Interac(캐나다)",
+      "zht": null
+     },
+     {
+      "slug": "mada",
+      "zh": "mada（沙特）",
+      "en": "mada",
+      "ja": "mada（サウジアラビア）",
+      "ko": "mada(사우디아라비아)",
+      "zht": "mada（沙烏地）"
+     },
+     {
+      "slug": "mydebit",
+      "zh": "MyDebit（马来西亚）",
+      "en": "MyDebit",
+      "ja": "MyDebit（マレーシア）",
+      "ko": "MyDebit(말레이시아)",
+      "zht": "MyDebit（馬來西亞）"
+     },
+     {
+      "slug": "napas",
+      "zh": "NAPAS（越南）",
+      "en": "NAPAS",
+      "ja": "NAPAS（ベトナム）",
+      "ko": "NAPAS(베트남)",
+      "zht": null
+     },
+     {
+      "slug": "quicpay",
+      "zh": "QUICPay（日本）",
+      "en": "QUICPay",
+      "ja": "QUICPay（クイックペイ）",
+      "ko": "QUICPay(일본)",
+      "zht": null
+     },
+     {
+      "slug": "none",
+      "zh": "无卡组织（商户自有卡 / 本地卡）",
+      "en": "No network (private label / local)",
+      "ja": "国際ブランドなし（ハウスカード／国内専用）",
+      "ko": "카드 브랜드 없음(자체 카드 / 국내 전용)",
+      "zht": "無卡組織（商家自有卡 / 本地卡）"
+     }
+    ]
+   },
+   "issuer": null,
+   "authors": null,
+   "albums": null,
+   "ad": {
+    "id": "LoupeHouse",
+    "placement": "explore",
+    "format": "card",
+    "category": "app",
+    "advertiser": "Loupe",
+    "legalName": "Loupe",
+    "href": "https://loupe-translator.pages.dev/?utm_source=cardart&utm_medium=ad&utm_campaign=explore&utm_content=v3",
+    "domain": "loupe-translator.pages.dev",
+    "copy": {
+     "en": {
+      "name": "Loupe",
+      "tagline": "Live screen translator for iPhone & iPad"
+     },
+     "zh": {
+      "name": "Loupe",
+      "tagline": "iPhone、iPad 离线屏幕实时翻译"
+     },
+     "zht": {
+      "name": "Loupe",
+      "tagline": "iPhone、iPad 離線螢幕即時翻譯"
+     },
+     "ja": {
+      "name": "Loupe",
+      "tagline": "iPhone・iPadのオフライン画面リアルタイム翻訳"
+     },
+     "ko": {
+      "name": "Loupe",
+      "tagline": "iPhone·iPad 오프라인 실시간 화면 번역 앱"
+     },
+     "de": {
+      "name": "Loupe",
+      "tagline": "Offline-Bildschirmübersetzer für iPhone & iPad"
+     },
+     "es": {
+      "name": "Loupe",
+      "tagline": "Traductor de pantalla offline para iPhone y iPad"
+     },
+     "pt": {
+      "name": "Loupe",
+      "tagline": "Tradutor de tela ao vivo para iPhone e iPad"
+     },
+     "fr": {
+      "name": "Loupe",
+      "tagline": "Traducteur d’écran en direct pour iPhone et iPad"
+     }
+    },
+    "accent": null,
+    "images": {
+     "w1536": "/img/ads/LoupeHouse/v3/w1536.webp",
+     "w1024": "/img/ads/LoupeHouse/v3/w1024.webp",
+     "w640": "/img/ads/LoupeHouse/v3/w640.webp",
+     "w480": "/img/ads/LoupeHouse/v3/w480.webp"
+    },
+    "variant": "v3",
+    "logo": "/img/ads/LoupeHouse/v3/logo.webp",
+    "slot": 1,
+    "clickAction": "direct",
+    "beacon": "1797692267.62b12WwWVuHc.D8cQsEfAXaatTdVwjGj6fA.v3"
+   },
+   "origin": "https://cardart.cc"
+  }
+ },
+ "actionData": null,
+ "errors": null
+}

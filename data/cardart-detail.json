@@ -1,0 +1,504 @@
+{
+ "loaderData": {
+  "root": {
+   "locale": "en",
+   "theme": "system",
+   "user": null,
+   "turnstileSiteKey": "0x4AAAAAAFAZPw_g8mLO4Dx-",
+   "devLogin": false,
+   "appleEnabled": true,
+   "emailLogin": true,
+   "unreadNotifications": 0,
+   "hasAds": false,
+   "timeZone": "UTC",
+   "rumSampleRate": 0.25,
+   "changelogLatest": "2026-12-14-maker-zz-brands-fashion-bath",
+   "imgHost": null,
+   "mainland": false
+  },
+  "routes/_site": {
+   "footerAd": null,
+   "houseFooter": true,
+   "day": 20806
+  },
+  "routes/_site.c.$id": {
+   "card": {
+    "id": "g5lm22n1ym",
+    "title": "百夫长黑卡",
+    "titleEn": null,
+    "status": "approved",
+    "featured": false,
+    "dominantColor": "#121214",
+    "images": {
+     "png": "/img/cards/g5lm22n1ym/v2/card.png",
+     "w1536": "/img/cards/g5lm22n1ym/v2/w1536.webp",
+     "w640": "/img/cards/g5lm22n1ym/v2/w640.webp",
+     "w1024": "/img/cards/g5lm22n1ym/v2/w1024.webp",
+     "w480": "/img/cards/g5lm22n1ym/v2/w480.webp"
+    },
+    "author": {
+     "id": "vCklURtWySY6NNURB0RP5gCiUJvwIj4r",
+     "name": "aquabet",
+     "handle": "aquabet",
+     "image": "/img/avatars/vCklURtWySY6NNURB0RP5gCiUJvwIj4r/muf7itor.webp"
+    },
+    "likeCount": 290,
+    "downloadCount": 23592,
+    "commentCount": 4,
+    "likedByViewer": false,
+    "typeSlug": "payment",
+    "regionCode": "GLOBAL",
+    "publishedAt": 1790234832721,
+    "createdAt": 1790234820405,
+    "description": null,
+    "descriptionEn": null,
+    "type": {
+     "slug": "payment",
+     "zh": "借记卡或信用卡",
+     "en": "Debit or Credit Card",
+     "ja": "デビット／クレジットカード",
+     "ko": "신용·체크카드",
+     "zht": "簽帳金融卡或信用卡",
+     "icon": "credit-card"
+    },
+    "region": {
+     "code": "GLOBAL",
+     "zh": "全球",
+     "en": "Global",
+     "ja": "グローバル",
+     "ko": "전 세계",
+     "zht": null,
+     "continent": "global"
+    },
+    "issuer": null,
+    "issuerName": null,
+    "network": {
+     "slug": "amex",
+     "zh": "美国运通",
+     "en": "American Express",
+     "ja": "アメリカン・エキスプレス",
+     "ko": null,
+     "zht": "美國運通"
+    },
+    "origin": "real",
+    "themes": [],
+    "tags": [],
+    "width": 1536,
+    "height": 969,
+    "bytes": 1303850,
+    "updatedAt": 1792782640651,
+    "rejectReason": null,
+    "visibility": null,
+    "needsPublicReview": false,
+    "resubmit": null,
+    "imageHidden": false,
+    "deleteBlocks": false,
+    "clean": null,
+    "layers": false,
+    "moderation": null
+   },
+   "comments": [
+    {
+     "id": "xeH4fdKgsA",
+     "cardId": "g5lm22n1ym",
+     "parentId": null,
+     "body": "nice one broski, just finna larp someone",
+     "status": "visible",
+     "author": {
+      "id": "0wStyXBkrHBqB3cRGPwgvA9LN0VksXy9",
+      "name": "Juanchi",
+      "handle": "juanchi152011",
+      "image": "/img/avatars/0wStyXBkrHBqB3cRGPwgvA9LN0VksXy9/muxgq7qi.webp"
+     },
+     "createdAt": 1791338734433,
+     "canDelete": false,
+     "replies": [
+      {
+       "id": "bvy4h5zRQP",
+       "cardId": "g5lm22n1ym",
+       "parentId": "xeH4fdKgsA",
+       "body": "How i can do it",
+       "status": "visible",
+       "author": {
+        "id": "2je6HseA1glo54N9BuKvaII89Ava68kS",
+        "name": "Santiago Gorráez",
+        "handle": "santigorraez",
+        "image": null
+       },
+       "createdAt": 1797217956356,
+       "canDelete": false,
+       "replies": []
+      },
+      {
+       "id": "fEcVmKTZwk",
+       "cardId": "g5lm22n1ym",
+       "parentId": "xeH4fdKgsA",
+       "body": "Init",
+       "status": "visible",
+       "author": {
+        "id": "6Ut6trtjkHtRtfXvOv9qBmz3CaP0l9qu",
+        "name": "Rodin Shabani",
+        "handle": "yp56knpsg7",
+        "image": null
+       },
+       "createdAt": 1797451262099,
+       "canDelete": false,
+       "replies": []
+      }
+     ]
+    },
+    {
+     "id": "X90OEL9afj",
+     "cardId": "g5lm22n1ym",
+     "parentId": null,
+     "body": "nice",
+     "status": "visible",
+     "author": {
+      "id": "GJ3xTow5l378jgYzvNsHqh4aLcXKqzQE",
+      "name": "Zuhair Halawa",
+      "handle": "zuhairhalawa21",
+      "image": "/img/avatars/GJ3xTow5l378jgYzvNsHqh4aLcXKqzQE/mutub6el.webp"
+     },
+     "createdAt": 1791121831015,
+     "canDelete": false,
+     "replies": []
+    }
+   ],
+   "more": [],
+   "similar": [
+    {
+     "id": "3Pib8j1oeV",
+     "title": "J.N",
+     "titleEn": null,
+     "issuer": {
+      "slug": "icbc",
+      "zh": "中国工商银行",
+      "en": "Industrial and Commercial Bank of China (ICBC)",
+      "ja": "中国工商銀行",
+      "ko": "중국공상은행",
+      "zht": "中國工商銀行"
+     },
+     "status": "approved",
+     "featured": false,
+     "dominantColor": "#cfd0d2",
+     "images": {
+      "png": "/img/cards/3Pib8j1oeV/v1/card.png",
+      "w1536": "/img/cards/3Pib8j1oeV/v1/w1536.webp",
+      "w640": "/img/cards/3Pib8j1oeV/v1/w640.webp",
+      "w1024": "/img/cards/3Pib8j1oeV/v1/w1024.webp",
+      "w480": "/img/cards/3Pib8j1oeV/v1/w480.webp"
+     },
+     "author": {
+      "id": "j1i3TosztZrcSMXk4K5MlDvl9xSF0ocx",
+      "name": "Leo",
+      "handle": "zprmsrmvs9",
+      "image": null
+     },
+     "likeCount": 0,
+     "downloadCount": 37,
+     "commentCount": 1,
+     "likedByViewer": false,
+     "typeSlug": "payment",
+     "regionCode": "GLOBAL",
+     "publishedAt": 1797286676089,
+     "createdAt": 1797286663842
+    },
+    {
+     "id": "yTTKSNeAvM",
+     "title": "Apple Card Normal",
+     "titleEn": null,
+     "issuer": {
+      "slug": "apple",
+      "zh": "苹果",
+      "en": "Apple",
+      "ja": null,
+      "ko": null,
+      "zht": "Apple"
+     },
+     "issuerInTitle": "title",
+     "status": "approved",
+     "featured": false,
+     "dominantColor": "#f6ac51",
+     "images": {
+      "png": "/img/cards/yTTKSNeAvM/v1/card.png",
+      "w1536": "/img/cards/yTTKSNeAvM/v1/w1536.webp",
+      "w640": "/img/cards/yTTKSNeAvM/v1/w640.webp",
+      "w1024": "/img/cards/yTTKSNeAvM/v1/w1024.webp",
+      "w480": "/img/cards/yTTKSNeAvM/v1/w480.webp"
+     },
+     "author": {
+      "id": "o1AwbN2k5ALzWwHQPu8jQChjZ4VE1yNl",
+      "name": "João Pedro",
+      "handle": "fernandesjpfm",
+      "image": "/img/avatars/o1AwbN2k5ALzWwHQPu8jQChjZ4VE1yNl/mxo73cdd.webp"
+     },
+     "likeCount": 1,
+     "downloadCount": 25,
+     "commentCount": 0,
+     "likedByViewer": false,
+     "typeSlug": "payment",
+     "regionCode": "GLOBAL",
+     "publishedAt": 1797309399557,
+     "createdAt": 1797309386163
+    },
+    {
+     "id": "AWG9yNnVGd",
+     "title": "What's girls want",
+     "titleEn": null,
+     "issuer": {
+      "slug": "american-express-us",
+      "zh": "美国运通（美国）",
+      "en": "American Express (Amex) US",
+      "ja": "アメリカン・エキスプレス（米国）",
+      "ko": null,
+      "zht": "美國運通（美國）"
+     },
+     "status": "approved",
+     "featured": false,
+     "dominantColor": "#cfced7",
+     "images": {
+      "png": "/img/cards/AWG9yNnVGd/v1/card.png",
+      "w1536": "/img/cards/AWG9yNnVGd/v1/w1536.webp",
+      "w640": "/img/cards/AWG9yNnVGd/v1/w640.webp",
+      "w1024": "/img/cards/AWG9yNnVGd/v1/w1024.webp",
+      "w480": "/img/cards/AWG9yNnVGd/v1/w480.webp"
+     },
+     "author": {
+      "id": "BOQJrQZDt5eteQxUTnwImcMlEdqI2fqD",
+      "name": "Maxime Vincent",
+      "handle": "sgcsgm87cv",
+      "image": null
+     },
+     "likeCount": 1,
+     "downloadCount": 4,
+     "commentCount": 0,
+     "likedByViewer": false,
+     "typeSlug": "payment",
+     "regionCode": "GLOBAL",
+     "publishedAt": 1797540700415,
+     "createdAt": 1797540688995
+    },
+    {
+     "id": "GlIHyGVvCD",
+     "title": "Hello kitty x mcdonalds BLUE",
+     "titleEn": null,
+     "issuerName": "mcdonalds",
+     "issuerInTitle": "title",
+     "status": "approved",
+     "featured": false,
+     "dominantColor": "#8cb2ed",
+     "images": {
+      "png": "/img/cards/GlIHyGVvCD/v1/card.png",
+      "w1536": "/img/cards/GlIHyGVvCD/v1/w1536.webp",
+      "w640": "/img/cards/GlIHyGVvCD/v1/w640.webp",
+      "w1024": "/img/cards/GlIHyGVvCD/v1/w1024.webp",
+      "w480": "/img/cards/GlIHyGVvCD/v1/w480.webp"
+     },
+     "author": {
+      "id": "EMJwAEbTaua7XSDJn8NXO4iZzU7pVPBN",
+      "name": "dddd",
+      "handle": "rhpwnmchzd",
+      "image": null
+     },
+     "likeCount": 1,
+     "downloadCount": 4,
+     "commentCount": 0,
+     "likedByViewer": false,
+     "typeSlug": "payment",
+     "regionCode": "GLOBAL",
+     "publishedAt": 1797540051213,
+     "createdAt": 1797540038679
+    },
+    {
+     "id": "fZQhyPnzCa",
+     "title": "Azul Itaú Mastercard Skyline",
+     "titleEn": null,
+     "issuer": {
+      "slug": "itau",
+      "zh": "伊塔乌联合银行",
+      "en": "Itaú Unibanco",
+      "ja": null,
+      "ko": null,
+      "zht": "伊塔烏聯合銀行"
+     },
+     "status": "approved",
+     "featured": false,
+     "dominantColor": "#e5ebef",
+     "images": {
+      "png": "/img/cards/fZQhyPnzCa/v1/card.png",
+      "w1536": "/img/cards/fZQhyPnzCa/v1/w1536.webp",
+      "w640": "/img/cards/fZQhyPnzCa/v1/w640.webp",
+      "w1024": "/img/cards/fZQhyPnzCa/v1/w1024.webp",
+      "w480": "/img/cards/fZQhyPnzCa/v1/w480.webp"
+     },
+     "author": {
+      "id": "4MUD9ru3KqCGHlGn6EQ2zsCrMt1ROa1F",
+      "name": "Louie D S Nunes",
+      "handle": "louieikishima",
+      "image": "/img/avatars/4MUD9ru3KqCGHlGn6EQ2zsCrMt1ROa1F/mvo36yc5.webp"
+     },
+     "likeCount": 0,
+     "downloadCount": 18,
+     "commentCount": 0,
+     "likedByViewer": false,
+     "typeSlug": "payment",
+     "regionCode": "GLOBAL",
+     "publishedAt": 1797288217875,
+     "createdAt": 1797288205392
+    },
+    {
+     "id": "EBgy09BbWh",
+     "title": "speci",
+     "titleEn": null,
+     "issuer": {
+      "slug": "boc",
+      "zh": "中国银行",
+      "en": "Bank of China",
+      "ja": "中国銀行",
+      "ko": "중국은행",
+      "zht": "中國銀行"
+     },
+     "status": "approved",
+     "featured": false,
+     "dominantColor": "#131313",
+     "images": {
+      "png": "/img/cards/EBgy09BbWh/v1/card.png",
+      "w1536": "/img/cards/EBgy09BbWh/v1/w1536.webp",
+      "w640": "/img/cards/EBgy09BbWh/v1/w640.webp",
+      "w1024": "/img/cards/EBgy09BbWh/v1/w1024.webp",
+      "w480": "/img/cards/EBgy09BbWh/v1/w480.webp"
+     },
+     "author": {
+      "id": "3N0RpDPmmJjs5K7WPULQL7EGw8TeKkWG",
+      "name": "Emmanuel Richard Kho",
+      "handle": "9cngzy4mwv",
+      "image": null
+     },
+     "likeCount": 0,
+     "downloadCount": 6,
+     "commentCount": 0,
+     "likedByViewer": false,
+     "typeSlug": "payment",
+     "regionCode": "GLOBAL",
+     "publishedAt": 1797416557467,
+     "createdAt": 1797416063481
+    },
+    {
+     "id": "BJHaYfxEXk",
+     "title": "OKX 떡상 고양이 짤",
+     "titleEn": null,
+     "issuer": {
+      "slug": "okx",
+      "zh": "OKX Card",
+      "en": "OKX Card",
+      "ja": null,
+      "ko": null,
+      "zht": null
+     },
+     "status": "approved",
+     "featured": false,
+     "dominantColor": "#0e1019",
+     "images": {
+      "png": "/img/cards/BJHaYfxEXk/v1/card.png",
+      "w1536": "/img/cards/BJHaYfxEXk/v1/w1536.webp",
+      "w640": "/img/cards/BJHaYfxEXk/v1/w640.webp",
+      "w1024": "/img/cards/BJHaYfxEXk/v1/w1024.webp",
+      "w480": "/img/cards/BJHaYfxEXk/v1/w480.webp"
+     },
+     "cleanTile": {
+      "w640": "/img/cards/BJHaYfxEXk/v1/clean-w640.webp",
+      "w1536": "/img/cards/BJHaYfxEXk/v1/clean.webp"
+     },
+     "author": {
+      "id": "uXEE58tu17cIpTXjzjiKCYpbLBj3CtLV",
+      "name": "민재 이",
+      "handle": "z99456hkwv",
+      "image": null
+     },
+     "likeCount": 0,
+     "downloadCount": 10,
+     "commentCount": 0,
+     "likedByViewer": false,
+     "typeSlug": "payment",
+     "regionCode": "GLOBAL",
+     "publishedAt": 1797268970369,
+     "createdAt": 1797268955329
+    },
+    {
+     "id": "WhUpqunfDx",
+     "title": "america",
+     "titleEn": null,
+     "issuer": {
+      "slug": "american-express-us",
+      "zh": "美国运通（美国）",
+      "en": "American Express (Amex) US",
+      "ja": "アメリカン・エキスプレス（米国）",
+      "ko": null,
+      "zht": "美國運通（美國）"
+     },
+     "status": "approved",
+     "featured": false,
+     "dominantColor": "#1c1c1c",
+     "images": {
+      "png": "/img/cards/WhUpqunfDx/v1/card.png",
+      "w1536": "/img/cards/WhUpqunfDx/v1/w1536.webp",
+      "w640": "/img/cards/WhUpqunfDx/v1/w640.webp",
+      "w1024": "/img/cards/WhUpqunfDx/v1/w1024.webp",
+      "w480": "/img/cards/WhUpqunfDx/v1/w480.webp"
+     },
+     "author": {
+      "id": "zP8kflVlQVU4ecd1XFhPLpBu1geTf7aP",
+      "name": "Jan Pawlata",
+      "handle": "7mfgphz74w",
+      "image": null
+     },
+     "likeCount": 0,
+     "downloadCount": 13,
+     "commentCount": 0,
+     "likedByViewer": false,
+     "typeSlug": "payment",
+     "regionCode": "GLOBAL",
+     "publishedAt": 1797193073612,
+     "createdAt": 1797193057821
+    }
+   ],
+   "neighbors": {
+    "prev": {
+     "id": "QWs8A7cenn",
+     "title": "匯立銀行粉紅豹",
+     "titleEn": null
+    },
+    "next": {
+     "id": "ZOxVu2h8KI",
+     "title": "Revolut金屬卡",
+     "titleEn": null
+    }
+   },
+   "permissions": {
+    "owner": false,
+    "staff": false,
+    "admin": false,
+    "canEdit": false,
+    "textLocked": false,
+    "canDelete": false
+   },
+   "taxonomy": null,
+   "revisionPending": false,
+   "albumCount": 41,
+   "origin": "https://cardart.cc",
+   "descUnits": {
+    "description": null,
+    "descriptionEn": null
+   },
+   "followingAuthor": false,
+   "ad": null,
+   "houseAd": {
+    "initial": "ethena",
+    "plasmaCopy": "ai",
+    "ethenaPromo": true
+   }
+  }
+ },
+ "actionData": null,
+ "errors": null
+}

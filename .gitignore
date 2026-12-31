@@ -1,0 +1,14 @@
+build/
+dist/
+*.xcodeproj/
+DerivedData/
+.DS_Store
+*.ipa
+*.tipa
+*.mobileprovision
+*.p12
+data/pages/
+data/enrich-pages/
+data/images/
+data/cardentify/webp/
+data/*.log

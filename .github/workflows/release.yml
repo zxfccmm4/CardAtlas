@@ -1,0 +1,107 @@
+name: Release Unsigned IPA
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version override (e.g. 1.0.0; defaults to ref name)'
+        required: false
+        type: string
+      create_release:
+        description: 'Publish GitHub Release (uncheck for build-only dry run)'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-and-release:
+    runs-on: macos-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Inspect toolchain & install XcodeGen
+        run: |
+          xcodebuild -version
+          if ! command -v xcodegen >/dev/null 2>&1; then
+            brew install xcodegen
+          fi
+          xcodegen --version
+
+      - name: Resolve version metadata
+        id: meta
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" && -n "${{ inputs.version }}" ]]; then
+            RAW_TAG="${{ inputs.version }}"
+          elif [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            RAW_TAG="${GITHUB_REF_NAME}"
+          else
+            RAW_TAG="v1.0.0"
+          fi
+          CLEAN_VERSION="${RAW_TAG#v}"
+          echo "tag=${RAW_TAG}" >> "$GITHUB_OUTPUT"
+          echo "version=${CLEAN_VERSION}" >> "$GITHUB_OUTPUT"
+          if [[ "$CLEAN_VERSION" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]; then
+            echo "marketing_version=${CLEAN_VERSION}" >> "$GITHUB_OUTPUT"
+          else
+            echo "marketing_version=" >> "$GITHUB_OUTPUT"
+          fi
+          echo "Resolved tag=${RAW_TAG}, version=${CLEAN_VERSION}"
+
+      - name: Build unsigned & sideloadable IPAs
+        env:
+          CARDATLAS_MARKETING_VERSION: ${{ steps.meta.outputs.marketing_version }}
+          CARDATLAS_BUILD_NUMBER: ${{ github.run_number }}
+        run: ./Scripts/build_ipa.sh
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: CardAtlas-${{ steps.meta.outputs.tag }}
+          path: |
+            dist/CardAtlas-unsigned.ipa
+            dist/CardAtlas.ipa
+            dist/CardAtlas-hotd0g-only.ipa
+            dist/CardAtlas-trollstore.tipa
+            dist/SHA256SUMS.txt
+            dist/BUILD-INFO.txt
+          if-no-files-found: error
+
+      - name: Publish GitHub Release
+        if: >-
+          (github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')) ||
+          (github.event_name == 'workflow_dispatch' && inputs.create_release)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: CardAtlas ${{ steps.meta.outputs.tag }}
+          draft: false
+          prerelease: ${{ contains(steps.meta.outputs.tag, '-') }}
+          generate_release_notes: true
+          body: |
+            ## Artifacts / 构建产物
+
+            - **`CardAtlas-unsigned.ipa`** — Raw unsigned IPA (`arm64`, no `_CodeSignature`) for signing with your own certificate / signing tool. / 原始未签名 IPA，适合使用个人证书或第三方签名工具自签。
+            - **`CardAtlas.ipa`** — Ad-hoc signed with App Group (`group.com.cardatlas.app`) for SideStore / AltStore (`worse_query` + `hotd0g` fallback).
+            - **`CardAtlas-hotd0g-only.ipa`** — Ad-hoc signed without App Group (`hotd0g` fallback only).
+            - **`CardAtlas-trollstore.tipa`** — No-sandbox build for TrollStore.
+            - **`SHA256SUMS.txt`** / **`BUILD-INFO.txt`** — Checksums and build metadata.
+          files: |
+            dist/CardAtlas-unsigned.ipa
+            dist/CardAtlas.ipa
+            dist/CardAtlas-hotd0g-only.ipa
+            dist/CardAtlas-trollstore.tipa
+            dist/SHA256SUMS.txt
+            dist/BUILD-INFO.txt

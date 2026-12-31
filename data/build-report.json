@@ -1,0 +1,28 @@
+{
+  "generatedAt": "2026-12-19T18:18:22.998Z",
+  "schemaVersion": 2,
+  "enrichmentApplied": true,
+  "count": 13194,
+  "issuers": 774,
+  "authors": 2508,
+  "sizeBytes": 2881341,
+  "coverage": {
+    "cardart": 12260,
+    "cardentify": 934,
+    "origin": 13194,
+    "themes": 7892,
+    "network": 9418,
+    "layers": 2409,
+    "clean": 2455,
+    "featured": 18,
+    "validDominantColor": 11963,
+    "noRegion": 135,
+    "noIssuer": 3221,
+    "issuerNameOnly": 1336,
+    "cardentifyWithBins": 415,
+    "cardentifyMultiImage": 44,
+    "cardentifySvgConverted": 19,
+    "sameTitleGroups": 698
+  },
+  "errors": []
+}

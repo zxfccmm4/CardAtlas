@@ -1,0 +1,365 @@
+{
+  "generatedAt": "2026-12-19T12:37:25.476Z",
+  "elapsedSec": 870,
+  "complete": true,
+  "failedPartitions": [],
+  "partitions": [
+    {
+      "key": "theme-anime-cartoon",
+      "kind": "theme",
+      "value": "anime-cartoon",
+      "total": 2785,
+      "fetched": 2785,
+      "pages": 117,
+      "error": null
+    },
+    {
+      "key": "theme-art-culture",
+      "kind": "theme",
+      "value": "art-culture",
+      "total": 2283,
+      "fetched": 2283,
+      "pages": 96,
+      "error": null
+    },
+    {
+      "key": "theme-cute",
+      "kind": "theme",
+      "value": "cute",
+      "total": 2002,
+      "fetched": 2002,
+      "pages": 84,
+      "error": null
+    },
+    {
+      "key": "theme-city-travel",
+      "kind": "theme",
+      "value": "city-travel",
+      "total": 1742,
+      "fetched": 1742,
+      "pages": 73,
+      "error": null
+    },
+    {
+      "key": "theme-brands",
+      "kind": "theme",
+      "value": "brands",
+      "total": 1715,
+      "fetched": 1715,
+      "pages": 72,
+      "error": null
+    },
+    {
+      "key": "theme-nature",
+      "kind": "theme",
+      "value": "nature",
+      "total": 1659,
+      "fetched": 1659,
+      "pages": 70,
+      "error": null
+    },
+    {
+      "key": "theme-sports",
+      "kind": "theme",
+      "value": "sports",
+      "total": 274,
+      "fetched": 274,
+      "pages": 12,
+      "error": null
+    },
+    {
+      "key": "theme-luxury",
+      "kind": "theme",
+      "value": "luxury",
+      "total": 247,
+      "fetched": 247,
+      "pages": 11,
+      "error": null
+    },
+    {
+      "key": "layers",
+      "kind": "layers",
+      "value": true,
+      "total": 2409,
+      "fetched": 2409,
+      "pages": 101,
+      "error": null
+    },
+    {
+      "key": "origin-transit-real",
+      "kind": "origin",
+      "value": "real",
+      "total": 650,
+      "fetched": 650,
+      "pages": 28,
+      "error": null
+    },
+    {
+      "key": "origin-transit-original",
+      "kind": "origin",
+      "value": "original",
+      "total": 1644,
+      "fetched": 1644,
+      "pages": 69,
+      "error": null
+    },
+    {
+      "key": "origin-art-real",
+      "kind": "origin",
+      "value": "real",
+      "total": 95,
+      "fetched": 95,
+      "pages": 4,
+      "error": null
+    },
+    {
+      "key": "origin-art-original",
+      "kind": "origin",
+      "value": "original",
+      "total": 239,
+      "fetched": 239,
+      "pages": 10,
+      "error": null
+    },
+    {
+      "key": "origin-car-key-real",
+      "kind": "origin",
+      "value": "real",
+      "total": 4,
+      "fetched": 4,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "origin-car-key-original",
+      "kind": "origin",
+      "value": "original",
+      "total": 274,
+      "fetched": 274,
+      "pages": 12,
+      "error": null
+    },
+    {
+      "key": "origin-emoney-real",
+      "kind": "origin",
+      "value": "real",
+      "total": 141,
+      "fetched": 141,
+      "pages": 6,
+      "error": null
+    },
+    {
+      "key": "origin-emoney-original",
+      "kind": "origin",
+      "value": "original",
+      "total": 136,
+      "fetched": 136,
+      "pages": 6,
+      "error": null
+    },
+    {
+      "key": "origin-id-real",
+      "kind": "origin",
+      "value": "real",
+      "total": 9,
+      "fetched": 9,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "origin-id-original",
+      "kind": "origin",
+      "value": "original",
+      "total": 28,
+      "fetched": 28,
+      "pages": 2,
+      "error": null
+    },
+    {
+      "key": "network-visa",
+      "kind": "network",
+      "value": "visa",
+      "total": 2981,
+      "fetched": 2981,
+      "pages": 125,
+      "error": null
+    },
+    {
+      "key": "network-mastercard",
+      "kind": "network",
+      "value": "mastercard",
+      "total": 2363,
+      "fetched": 2363,
+      "pages": 99,
+      "error": null
+    },
+    {
+      "key": "network-unionpay",
+      "kind": "network",
+      "value": "unionpay",
+      "total": 1705,
+      "fetched": 1705,
+      "pages": 72,
+      "error": null
+    },
+    {
+      "key": "network-amex",
+      "kind": "network",
+      "value": "amex",
+      "total": 507,
+      "fetched": 507,
+      "pages": 22,
+      "error": null
+    },
+    {
+      "key": "network-jcb",
+      "kind": "network",
+      "value": "jcb",
+      "total": 157,
+      "fetched": 157,
+      "pages": 7,
+      "error": null
+    },
+    {
+      "key": "network-discover",
+      "kind": "network",
+      "value": "discover",
+      "total": 32,
+      "fetched": 32,
+      "pages": 2,
+      "error": null
+    },
+    {
+      "key": "network-diners",
+      "kind": "network",
+      "value": "diners",
+      "total": 22,
+      "fetched": 22,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-maestro",
+      "kind": "network",
+      "value": "maestro",
+      "total": 28,
+      "fetched": 28,
+      "pages": 2,
+      "error": null
+    },
+    {
+      "key": "network-bancontact",
+      "kind": "network",
+      "value": "bancontact",
+      "total": 2,
+      "fetched": 2,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-cartes-bancaires",
+      "kind": "network",
+      "value": "cartes-bancaires",
+      "total": 4,
+      "fetched": 4,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-docomo-id",
+      "kind": "network",
+      "value": "docomo-id",
+      "total": 10,
+      "fetched": 10,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-eftpos",
+      "kind": "network",
+      "value": "eftpos",
+      "total": 1,
+      "fetched": 1,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-elo",
+      "kind": "network",
+      "value": "elo",
+      "total": 3,
+      "fetched": 3,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-girocard",
+      "kind": "network",
+      "value": "girocard",
+      "total": 13,
+      "fetched": 13,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-interac",
+      "kind": "network",
+      "value": "interac",
+      "total": 17,
+      "fetched": 17,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-mada",
+      "kind": "network",
+      "value": "mada",
+      "total": 12,
+      "fetched": 12,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-mydebit",
+      "kind": "network",
+      "value": "mydebit",
+      "total": 10,
+      "fetched": 10,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-napas",
+      "kind": "network",
+      "value": "napas",
+      "total": 8,
+      "fetched": 8,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-quicpay",
+      "kind": "network",
+      "value": "quicpay",
+      "total": 3,
+      "fetched": 3,
+      "pages": 1,
+      "error": null
+    },
+    {
+      "key": "network-none",
+      "kind": "network",
+      "value": "none",
+      "total": 606,
+      "fetched": 606,
+      "pages": 26,
+      "error": null
+    }
+  ],
+  "counts": {
+    "themeCards": 7892,
+    "layers": 2409,
+    "origins": 3220,
+    "networks": 8484
+  }
+}

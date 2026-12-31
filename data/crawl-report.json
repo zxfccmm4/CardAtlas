@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-12-19T12:12:12.755Z",
+  "source": "https://cardart.cc/explore",
+  "elapsedSec": 273,
+  "complete": true,
+  "failedPartitions": [],
+  "partitions": [
+    {
+      "key": "payment-real",
+      "params": {
+        "type": "payment",
+        "origin": "real"
+      },
+      "total": 4365,
+      "fetched": 4365,
+      "pages": 182,
+      "error": null
+    },
+    {
+      "key": "payment-original",
+      "params": {
+        "type": "payment",
+        "origin": "original"
+      },
+      "total": 4675,
+      "fetched": 4675,
+      "pages": 195,
+      "error": null
+    },
+    {
+      "key": "transit",
+      "params": {
+        "type": "transit"
+      },
+      "total": 2294,
+      "fetched": 2294,
+      "pages": 96,
+      "error": null
+    },
+    {
+      "key": "art",
+      "params": {
+        "type": "art"
+      },
+      "total": 334,
+      "fetched": 334,
+      "pages": 14,
+      "error": null
+    },
+    {
+      "key": "car-key",
+      "params": {
+        "type": "car-key"
+      },
+      "total": 278,
+      "fetched": 278,
+      "pages": 12,
+      "error": null
+    },
+    {
+      "key": "emoney",
+      "params": {
+        "type": "emoney"
+      },
+      "total": 277,
+      "fetched": 277,
+      "pages": 12,
+      "error": null
+    },
+    {
+      "key": "id",
+      "params": {
+        "type": "id"
+      },
+      "total": 37,
+      "fetched": 37,
+      "pages": 2,
+      "error": null
+    }
+  ],
+  "uniqueCards": 12260,
+  "duplicateIds": 0,
+  "expectedSum": 12260
+}
