@@ -1,53 +1,116 @@
+<div align="center">
+
+<img src="docs/assets/icon.png" width="112" height="112" alt="CardAtlas 应用图标" />
+
 # CardAtlas · 卡面图鉴
 
-[English](README.md) | 简体中文
+**探索 13,194 张 Apple Wallet 卡面设计，并在 iOS 上原生为钱包卡片一键换肤。**
 
-原生 SwiftUI iOS 应用，浏览 **13,194** 张 Apple Wallet 卡面设计，并通过内置 **WQ Files**（`worse_query` + `hotd0g` 回退）直接将图鉴卡面或相册图片写入本机钱包卡片。
+[![Release](https://img.shields.io/github/v/release/zxfccmm4/CardAtlas?style=flat-square&color=175E83&label=release)](https://github.com/zxfccmm4/CardAtlas/releases)
+[![iOS 18.0+](https://img.shields.io/badge/iOS-18.0%2B-175E83?style=flat-square&logo=apple&logoColor=white)](https://github.com/zxfccmm4/CardAtlas/releases)
+[![Swift 6](https://img.shields.io/badge/Swift-6.0-F05138?style=flat-square&logo=swift&logoColor=white)](https://swift.org)
+[![Catalog](https://img.shields.io/badge/收录-13%2C194_张卡面-2C6E49?style=flat-square)](#图鉴数据概览)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0--or--later-4A5568?style=flat-square)](LICENSE)
 
-采用 **Swift 6 严格并发**，零第三方 Swift 包依赖，最低支持 **iOS 18.0**，基于 **GPL-3.0-or-later** 协议开源。
+[English](README.md) · **简体中文**
+
+[核心特性](#核心特性) · [应用截图](#应用截图) · [下载安装](#下载与安装) · [本地构建](#本地构建) · [自动发布](#自动发布) · [致谢](#致谢与参考)
+
+</div>
 
 ---
 
+CardAtlas 是一款原生 **SwiftUI** 应用，采用 **Swift 6 严格并发**且零第三方 Swift 包依赖。它将来自 [cardart.cc](https://cardart.cc/explore) 与 [Cardentify](https://cards.no2.ac/) 的 **13,194** 张 Apple Wallet 卡面，与内置 **WQ Files**（`worse_query` + `hotd0g` 回退）换肤引擎结合在一起——你可以直接将图鉴卡面或相册图片写入本机钱包卡片，并随时从自动备份一键还原。
+
 ## 核心特性
 
-- **13,194 张卡面与双数据源** — 收录 [cardart.cc](https://cardart.cc/explore) **12,260** 张与 [Cardentify](https://cards.no2.ac/) **934** 张（`2026-12-19` 快照），覆盖付款卡 `payment`（9,974）、交通卡 `transit`（2,294）、艺术卡面 `art`（334）、车钥匙 `car-key`（278）、电子货币 `emoney`（277）与证件 `id`（37）；涵盖 206 个地区、21 个卡组织、12 个主题、774 家发卡机构（含 2,455 张无标版、2,409 张可编辑图层、18 张精选）。
-- **Apple 钱包一键换肤** — 通过内置 WQ Files（优先 App Group `worse_query`，iOS 15–18 与 iOS 27.3 beta 2+ 自动回退 `hotd0g`）读取 `/private/var/mobile/Library/Passes/Cards`，支持直接写入图鉴卡面或从相册选图（全屏 1536×969 裁切），自动备份原始卡面并可一键还原。
-- **叠放与平铺双视图** — 「我的钱包」默认采用类似原生 Apple 钱包的叠放卡片布局，支持空间弹射动画、下拉收起与两段式机械震感，也可随时切换为平铺列表视图。
-- **光学详情与沉浸浏览** — 支持展示 / 钱包 / 原尺寸三视图，陀螺仪与拖动驱动光泽 / 幻彩 / 金属效果，带标与无标切换、相似推荐、作者主页以及 iOS 18 原生 Zoom 缩放转场。
-- **柔和渐进模糊与流畅导航** — 探索、图鉴、钱包三页恢复 iOS 26 风格的顶部柔和渐进模糊效果；图鉴顶部分类栏随页面自然滚动。
-- **收藏、卡册与历史** — 基于 SwiftData 持久化，支持 2×2 封面卡册、新建/重命名/删除/批量编辑，以及最多 200 条浏览历史。
-- **五语适配与无障碍** — 支持英文、简体中文、繁体中文、日文与韩文；支持 VoiceOver 自定义操作、Dynamic Type（最高 AX5）及减弱动态效果。
-- **高性能图片管线** — 96 MB 内存缓存 + 512 MB LRU 磁盘缓存、并发闸门（6）、ImageIO 降采样（`w480`/`w640`/`w1024`/`w1536`）、预取/取消及域名回退。
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Apple 钱包一键换肤</strong><br/>
+      读取 <code>/private/var/mobile/Library/Passes/Cards</code> 中的已安装卡片，支持图鉴直写或相册选图（全屏 <code>1536×969</code> 裁切），写入前自动备份原始卡面，支持随时还原。
+    </td>
+    <td width="50%" valign="top">
+      <strong>叠放与平铺双视图</strong><br/>
+      「我的钱包」采用类似原生 Apple 钱包的叠放卡片布局，具备空间弹射动效、下拉收起与两段式机械震感，也可随时切换为平铺列表视图。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>光学卡面舞台</strong><br/>
+      支持<em>展示</em>、<em>钱包</em>、<em>原尺寸</em>三种视图，陀螺仪与拖动驱动光泽、幻彩、金属效果，支持无标/带标切换、本地相似推荐与作者主页。
+    </td>
+    <td width="50%" valign="top">
+      <strong>流畅导航与柔和模糊</strong><br/>
+      探索、图鉴、钱包三页恢复 iOS 26 风格的顶部柔和渐进模糊；图鉴分类筛选栏随页面自然滚动，全局统一 iOS 18 原生 Zoom 缩放转场。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>多维搜索与收藏管理</strong><br/>
+      150 ms 防抖搜索，支持中英日韩、变音折叠、<code>@作者</code>、发卡机构、地区与主题；基于 SwiftData 持久化收藏、2×2 封面卡册与 200 条历史记录。
+    </td>
+    <td width="50%" valign="top">
+      <strong>高性能与无障碍</strong><br/>
+      96 MB 内存 + 512 MB LRU 磁盘缓存、ImageIO 降采样、并发闸门（6）与域名回退；支持五语本地化、VoiceOver 自定义操作、Dynamic Type（AX5）及减弱动态效果。
+    </td>
+  </tr>
+</table>
 
 ## 应用截图
 
-| 探索 | 图鉴 | 钱包预览 | 幻彩光效 | 深色探索 | 深色钱包 |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/02-discover.png" width="140"> | <img src="docs/screenshots/03-explore.png" width="140"> | <img src="docs/screenshots/11-detail-wallet.png" width="140"> | <img src="docs/screenshots/12-detail-holo.png" width="140"> | <img src="docs/screenshots/28-dark-discover.png" width="140"> | <img src="docs/screenshots/32-dark-wallet.png" width="140"> |
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/02-discover.png" width="180" alt="探索" /><br/><sub><b>探索</b></sub></td>
+    <td align="center"><img src="docs/screenshots/03-explore.png" width="180" alt="图鉴" /><br/><sub><b>图鉴</b></sub></td>
+    <td align="center"><img src="docs/screenshots/11-detail-wallet.png" width="180" alt="钱包预览" /><br/><sub><b>钱包预览</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/12-detail-holo.png" width="180" alt="幻彩光效" /><br/><sub><b>幻彩光效</b></sub></td>
+    <td align="center"><img src="docs/screenshots/28-dark-discover.png" width="180" alt="深色探索" /><br/><sub><b>深色模式 · 探索</b></sub></td>
+    <td align="center"><img src="docs/screenshots/32-dark-wallet.png" width="180" alt="深色钱包" /><br/><sub><b>深色模式 · 钱包</b></sub></td>
+  </tr>
+</table>
 
-## 安装与自动发布
+## 图鉴数据概览
 
-每次推送版本标签（`v*`）后，[GitHub Releases](https://github.com/zxfccmm4/CardAtlas/releases) 会自动构建并发布以下 **arm64** 安装包：
+内置离线目录（`CardAtlas/Resources/catalog.json`，2.7 MB，快照日期 `2026-12-19`）：
 
-| 产物 | 签名方式 | 用途 |
-| --- | --- | --- |
-| `CardAtlas-unsigned.ipa` | 原始未签名（不含 `_CodeSignature`） | 使用个人证书或第三方签名工具自签 |
-| `CardAtlas.ipa` | Ad-hoc + App Group（`group.com.cardatlas.app`） | SideStore / AltStore（`worse_query` + `hotd0g` 回退） |
-| `CardAtlas-hotd0g-only.ipa` | Ad-hoc（无 App Group） | 仅使用 `hotd0g` 回退通道 |
-| `CardAtlas-trollstore.tipa` | Ad-hoc（no-sandbox 权限） | TrollStore 免沙盒直接读写 |
+| 维度 | 数量 | 明细 |
+| :--- | ---: | :--- |
+| **卡面总数** | **13,194** | [cardart.cc](https://cardart.cc/explore) **12,260** · [Cardentify](https://cards.no2.ac/) **934** |
+| **卡种分类** | **6** | 付款卡 `9,974` · 交通卡 `2,294` · 艺术卡面 `334` · 车钥匙 `278` · 电子货币 `277` · 证件 `37` |
+| **索引维度** | — | `206` 个地区 · `21` 个卡组织 · `12` 个主题 · `774` 家发卡机构 |
+| **特色标签** | — | `2,455` 张无标版 · `2,409` 张可编辑图层 · `18` 张精选 |
+| **界面语言** | **5** | English · 简体中文 · 繁體中文 · 日本語 · 한국어 |
+
+## 下载与安装
+
+每次推送版本标签（`v*`）后，**[GitHub Releases](https://github.com/zxfccmm4/CardAtlas/releases)** 会自动构建并发布以下 **arm64** 安装包：
+
+| 安装包 | 签名方式 | 适用场景 |
+| :--- | :--- | :--- |
+| **`CardAtlas-unsigned.ipa`** | 原始未签名（不含 `_CodeSignature`） | 使用个人证书或第三方签名工具自签 |
+| **`CardAtlas.ipa`** | Ad-hoc + App Group（`group.com.cardatlas.app`） | SideStore / AltStore（`worse_query` + `hotd0g` 回退） |
+| **`CardAtlas-hotd0g-only.ipa`** | Ad-hoc（无 App Group） | 仅使用 `hotd0g` 回退通道 |
+| **`CardAtlas-trollstore.tipa`** | Ad-hoc（no-sandbox 权限） | TrollStore 免沙盒直接读写 |
 | `SHA256SUMS.txt` · `BUILD-INFO.txt` | — | 校验值与构建元数据 |
 
-> **兼容性提示**：iOS 26+ 使用 `worse_query` 需签名工具保留 App Group 权限；iOS 15–18 与 iOS 27.3 beta 2+ 将自动回退到 `hotd0g`。修改钱包卡面前请确保已生成原始备份。
+> [!NOTE]
+> 在 **iOS 26+** 上，`worse_query` 需要签名工具保留 App Group 权限；在 **iOS 15–18** 与 **iOS 27.3 beta 2+** 上，CardAtlas 会自动回退到 `hotd0g`。
+
+> [!TIP]
+> 每次修改钱包卡面前均会自动生成原始备份，可随时在「**钱包**」标签页中查看或一键还原。
 
 ## 本地构建
 
-环境要求：macOS + Xcode 26+（或 27.2）、Swift 6 及 [XcodeGen](https://github.com/yonaskolb/XcodeGen)。
+环境要求：**macOS**、**Xcode 26+**（或 27.2）、**Swift 6** 及 **[XcodeGen](https://github.com/yonaskolb/XcodeGen)**。
 
 ```bash
-# 从 project.yml 生成 Xcode 工程
+# 从 project.yml 生成 CardAtlas.xcodeproj
 xcodegen generate --spec project.yml
 
-# 在模拟器上运行单元与 UI 冒烟测试
+# 在模拟器上运行单元测试与 UI 冒烟测试
 xcodebuild test \
   -project CardAtlas.xcodeproj \
   -scheme CardAtlas \
@@ -61,18 +124,19 @@ xcodebuild test \
 CARDATLAS_MARKETING_VERSION=1.1.0 CARDATLAS_BUILD_NUMBER=2 ./Scripts/build_ipa.sh
 ```
 
-## GitHub Actions 自动发布
+## 自动发布
 
-[`.github/workflows/release.yml`](.github/workflows/release.yml) 会在 `macos-latest` 上自动构建 Release `arm64` 包并发布包含未签名 IPA 的 GitHub Release。发布新版本只需推送 `v` 开头的标签：
+[`.github/workflows/release.yml`](.github/workflows/release.yml) 会在 `macos-latest` 上运行 `./Scripts/build_ipa.sh`，并在推送 `v*` 标签后自动发布包含 **`CardAtlas-unsigned.ipa`** 及其他侧载变体的 GitHub Release：
 
 ```bash
-git tag v1.1.0
+git tag -a v1.1.0 -m "CardAtlas v1.1.0"
 git push origin v1.1.0
 ```
 
-也可以在仓库 **Actions** 页面通过 `workflow_dispatch` 手动触发构建或试运行。
+也可以在仓库 **Actions → Release Unsigned IPA** 页面通过 `workflow_dispatch` 手动触发构建或试运行。
 
-## 目录结构
+<details>
+<summary><b>目录结构</b></summary>
 
 ```text
 project.yml                         XcodeGen 工程定义（.xcodeproj 为生成产物）
@@ -91,10 +155,13 @@ CardAtlas/
 CardAtlasTests/                     单元测试（目录、搜索、筛选、缓存、动效、钱包引擎）
 CardAtlasUITests/                   UI 冒烟测试
 tools/                              Node.js / Python 数据抓取与目录构建脚本
-docs/                               设计方案、调研记录、提案与截图
+docs/                               设计文档、截图与 README 素材
 ```
 
-## 数据管线（`tools/`）
+</details>
+
+<details>
+<summary><b>数据管线（<code>tools/</code>）</b></summary>
 
 ```bash
 node tools/crawl_catalog.mjs        # 基础分区游标抓取
@@ -103,9 +170,12 @@ node tools/build_catalog.mjs        # 归一化校验并生成 CardAtlas/Resourc
 node tools/download_images.mjs      # 可选：下载 w640 本地镜像（已加入 .gitignore）
 ```
 
-## 调试深链
+</details>
 
-使用启动参数 `-deeplink <url>` 或直接打开 `cardatlas://`：
+<details>
+<summary><b>调试深链（<code>cardatlas://</code>）</b></summary>
+
+启动参数传入 `-deeplink <url>` 或直接通过 URL Scheme 打开：
 
 ```text
 cardatlas://explore
@@ -118,19 +188,27 @@ cardatlas://favorites?segment=albums
 cardatlas://card/<id>?mode=wallet&effect=holo&clean=1&sheet=original
 ```
 
+</details>
+
 ## 致谢与参考
 
 本应用嵌入了 **WQ Files** 的 GPL-3.0-or-later 代码，并以 **GPL-3.0-or-later** 协议发布，详情见 [`LICENSE`](LICENSE) 与 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 
-- **[AirCard for iOS](https://github.com/missuo/aircard-ios)**（missuo）— 钱包卡片检测、卡面写入、缓存清理与备份还原参考。
-- **[hotd0g](https://github.com/lostfnm/hotd0g)**（Simon Münch / lostfnm）— iOS 15.0 至 27.3（RC）沙盒逃逸。
-- **[worse_query](https://github.com/forcequitOS/worse_query)**（Taj C / forcequit）— App Group token 技术。
-- **[WQ Files](https://github.com/kolbicz/WQFiles)**（kolbicz）— 嵌入式沙盒访问层（`Vendor/WQAccess/`）。
-- **[SimLink](https://github.com/missuo/SimLink)**（missuo）— iOS 集成、工程结构与构建管线参考。
-- 数据与卡面来源：[cardart.cc](https://cardart.cc/explore) 与 [Cardentify](https://cards.no2.ac/)。
+| 项目 | 作者 | 用途 |
+| :--- | :--- | :--- |
+| **[AirCard for iOS](https://github.com/missuo/aircard-ios)** | missuo | 钱包卡片检测、卡面写入、缓存清理与备份还原参考 |
+| **[hotd0g](https://github.com/lostfnm/hotd0g)** | Simon Münch (lostfnm) | iOS 15.0 – 27.3（RC）沙盒逃逸 |
+| **[worse_query](https://github.com/forcequitOS/worse_query)** | Taj C (forcequit) | App Group token 技术 |
+| **[WQ Files](https://github.com/kolbicz/WQFiles)** | kolbicz | 嵌入式沙盒访问层（`Vendor/WQAccess/`） |
+| **[SimLink](https://github.com/missuo/SimLink)** | missuo | iOS 集成、工程结构与构建管线参考 |
+| **[cardart.cc](https://cardart.cc/explore)** · **[Cardentify](https://cards.no2.ac/)** | 社区 | 卡面元数据与图片来源 |
 
-## 许可与声明
+---
 
-CardAtlas 采用 **GNU General Public License v3.0 or later** 许可协议（[`LICENSE`](LICENSE)）。
+<div align="center">
 
-所有卡面图片与商标版权均归各发卡机构、原作者及原始来源站点所有。Apple、iPhone、iOS、Apple Pay 及 Apple Wallet 为 Apple Inc. 的商标，本项目与 Apple 无关联或背书关系。
+基于 **[GPL-3.0-or-later](LICENSE)** 协议开源 · © 2026 CardAtlas
+
+<sub>所有卡面图片与商标版权均归各发卡机构、原作者及原始来源站点所有。<br/>Apple、iPhone、iOS、Apple Pay 及 Apple Wallet 为 Apple Inc. 的商标，本项目与 Apple 无关联或背书关系。</sub>
+
+</div>

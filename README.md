@@ -1,78 +1,142 @@
+<div align="center">
+
+<img src="docs/assets/icon.png" width="112" height="112" alt="CardAtlas app icon" />
+
 # CardAtlas
 
-English | [简体中文](README.zh-CN.md)
+**Explore 13,194 Apple Wallet card designs — and skin your own Wallet passes natively on iOS.**
 
-A native SwiftUI iOS app for exploring **13,194** Apple Wallet card designs — and writing custom artwork directly to your installed Apple Wallet passes via **WQ Files** (`worse_query` + `hotd0g` fallback).
+[![Release](https://img.shields.io/github/v/release/zxfccmm4/CardAtlas?style=flat-square&color=175E83&label=release)](https://github.com/zxfccmm4/CardAtlas/releases)
+[![iOS 18.0+](https://img.shields.io/badge/iOS-18.0%2B-175E83?style=flat-square&logo=apple&logoColor=white)](https://github.com/zxfccmm4/CardAtlas/releases)
+[![Swift 6](https://img.shields.io/badge/Swift-6.0-F05138?style=flat-square&logo=swift&logoColor=white)](https://swift.org)
+[![Catalog](https://img.shields.io/badge/catalog-13%2C194_cards-2C6E49?style=flat-square)](#catalog-snapshot)
+[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0--or--later-4A5568?style=flat-square)](LICENSE)
 
-Built with **Swift 6 strict concurrency**, zero external Swift package dependencies, and targeting **iOS 18.0+**. Open-sourced under **GPL-3.0-or-later**.
+**English** · [简体中文](README.zh-CN.md)
+
+[Features](#features) · [Screenshots](#screenshots) · [Download](#download--install) · [Build](#build-from-source) · [Releases](#automated-releases) · [Credits](#acknowledgements)
+
+</div>
 
 ---
 
-## Highlights
+CardAtlas is a native **SwiftUI** app crafted with **Swift 6 strict concurrency** and zero external Swift package dependencies. It combines a searchable archive of **13,194** Apple Wallet card designs from [cardart.cc](https://cardart.cc/explore) and [Cardentify](https://cards.no2.ac/) with an embedded **WQ Files** (`worse_query` + `hotd0g` fallback) engine so you can write any catalog card or Photos image straight onto your installed Wallet passes — with automatic backups and one-tap restore.
 
-- **13,194 Card Designs Across Two Sources** — **12,260** from [cardart.cc](https://cardart.cc/explore) and **934** from [Cardentify](https://cards.no2.ac/) (`2026-12-19` snapshot), covering `payment` (9,974), `transit` (2,294), `art` (334), `car-key` (278), `emoney` (277), and `id` (37) across 206 regions, 21 networks, 12 themes, and 774 issuers (`2,455` clean, `2,409` layered, `18` featured).
-- **Apple Wallet Card Skinning** — Scan installed passes in `/private/var/mobile/Library/Passes/Cards` via embedded WQ Files (`worse_query` using App Group when available, `hotd0g` fallback on iOS 15–18 and iOS 27.3 beta 2+). Apply any catalog card or Photos image (with a full-screen 1536×969 cropper) directly to a pass, with automatic original backups and one-tap restore.
-- **Interactive Wallet Stack & Flat List** — Browse Wallet passes in an Apple Wallet-inspired overlapping deck featuring spatial card flight, pull-down-to-fold gestures, and two-stage haptics, or switch to a flat list anytime.
-- **Optical Card Detail & Immersive View** — Switch between Display, Wallet, and Original views with gyroscope/drag-driven Gloss, Holo, and Metal effects, clean-artwork toggles, local similarity recommendations, author pages, and native iOS 18 zoom transitions.
-- **Soft Progressive Blur & Fluid Navigation** — Restored iOS 26-style soft progressive blur under Discover, Explore, and Wallet headers; Explore's category bar scrolls smoothly with the card grid.
-- **Favorites, Albums & History** — Persistent SwiftData collections with custom 2×2 album covers, rename/delete/batch edit, and up to 200 recently viewed entries.
-- **5-Language Localization & Accessibility** — English, Simplified Chinese, Traditional Chinese, Japanese, and Korean; VoiceOver custom actions, Dynamic Type up to AX5, and Reduce Motion support.
-- **High-Performance Image Pipeline** — 96 MB memory cache + 512 MB LRU disk cache, concurrency throttling (6), ImageIO downsampling (`w480`/`w640`/`w1024`/`w1536`), prefetching/cancellation, and host fallback.
+## Features
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Wallet Card Skinning</strong><br/>
+      Scan installed passes in <code>/private/var/mobile/Library/Passes/Cards</code>, write any catalog design or Photos image via a full-screen <code>1536×969</code> cropper, and restore originals anytime from automatic backups.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Interactive Deck &amp; Flat List</strong><br/>
+      Browse Wallet passes in an Apple Wallet-inspired overlapping stack with spatial card flight, pull-down-to-fold gestures, and layered haptics — or toggle to a flat list view.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Optical Card Stage</strong><br/>
+      Inspect designs across <em>Display</em>, <em>Wallet</em>, and <em>Original</em> views with drag &amp; gyroscope-driven Gloss, Holo, and Metal shaders, clean-artwork toggles, similar-card suggestions, and author pages.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Fluid Navigation &amp; Soft Blur</strong><br/>
+      Restored iOS 26-style soft progressive blur under Discover, Explore, and Wallet headers, a naturally scrolling category bar in Explore, and unified iOS 18 native zoom transitions.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Multi-Facet Search &amp; Collections</strong><br/>
+      150 ms debounced search across CJK, Latin prefixes, diacritics, <code>@authors</code>, issuers, regions, and themes; persistent SwiftData favorites, 2×2 cover albums, and 200-item history.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Performance &amp; Accessibility</strong><br/>
+      96 MB memory + 512 MB LRU disk cache with ImageIO downsampling, concurrency gating (6), and host fallback. Localized in 5 languages with VoiceOver actions, Dynamic Type (AX5), and Reduce Motion.
+    </td>
+  </tr>
+</table>
 
 ## Screenshots
 
-| Discover | Explore | Wallet Preview | Holo Optics | Dark Discover | Dark Wallet |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| <img src="docs/screenshots/02-discover.png" width="140"> | <img src="docs/screenshots/03-explore.png" width="140"> | <img src="docs/screenshots/11-detail-wallet.png" width="140"> | <img src="docs/screenshots/12-detail-holo.png" width="140"> | <img src="docs/screenshots/28-dark-discover.png" width="140"> | <img src="docs/screenshots/32-dark-wallet.png" width="140"> |
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/screenshots/02-discover.png" width="180" alt="Discover" /><br/><sub><b>Discover</b></sub></td>
+    <td align="center"><img src="docs/screenshots/03-explore.png" width="180" alt="Explore" /><br/><sub><b>Explore</b></sub></td>
+    <td align="center"><img src="docs/screenshots/11-detail-wallet.png" width="180" alt="Wallet Preview" /><br/><sub><b>Wallet Preview</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/12-detail-holo.png" width="180" alt="Holo Optics" /><br/><sub><b>Holo Optics</b></sub></td>
+    <td align="center"><img src="docs/screenshots/28-dark-discover.png" width="180" alt="Dark Discover" /><br/><sub><b>Dark Mode · Discover</b></sub></td>
+    <td align="center"><img src="docs/screenshots/32-dark-wallet.png" width="180" alt="Dark Wallet" /><br/><sub><b>Dark Mode · Wallet</b></sub></td>
+  </tr>
+</table>
 
-## Installation & Releases
+## Catalog Snapshot
 
-Pre-built **arm64** packages are automatically published on [GitHub Releases](https://github.com/zxfccmm4/CardAtlas/releases) whenever a version tag (`v*`) is pushed:
+Bundled offline catalog (`CardAtlas/Resources/catalog.json`, 2.7 MB, snapshot date `2026-12-19`):
 
-| Artifact | Signing | Purpose |
-| --- | --- | --- |
-| `CardAtlas-unsigned.ipa` | Raw unsigned (no `_CodeSignature`) | Sign with your own certificate / signing tool |
-| `CardAtlas.ipa` | Ad-hoc + App Group (`group.com.cardatlas.app`) | SideStore / AltStore (`worse_query` + `hotd0g` fallback) |
-| `CardAtlas-hotd0g-only.ipa` | Ad-hoc (no App Group) | `hotd0g` fallback only |
-| `CardAtlas-trollstore.tipa` | Ad-hoc (no-sandbox entitlements) | TrollStore direct file access |
-| `SHA256SUMS.txt` · `BUILD-INFO.txt` | — | Checksums and build metadata |
+| Metric | Count | Breakdown |
+| :--- | ---: | :--- |
+| **Total Cards** | **13,194** | [cardart.cc](https://cardart.cc/explore) **12,260** · [Cardentify](https://cards.no2.ac/) **934** |
+| **Card Types** | **6** | Payment `9,974` · Transit `2,294` · Art `334` · Car Key `278` · E-Money `277` · ID `37` |
+| **Taxonomy** | — | `206` regions · `21` networks · `12` themes · `774` issuers |
+| **Special Variants** | — | `2,455` clean artwork · `2,409` layered · `18` featured |
+| **Languages** | **5** | English · 简体中文 · 繁體中文 · 日本語 · 한국어 |
 
-> **Compatibility note**: On iOS 26+, `worse_query` requires an App Group entitlement preserved by your signer. On iOS 15–18 and iOS 27.3 beta 2+, CardAtlas falls back to `hotd0g` automatically. Always keep automatic backups enabled before modifying Wallet passes.
+## Download & Install
+
+Every version tag (`v*`) automatically publishes **arm64** packages to **[GitHub Releases](https://github.com/zxfccmm4/CardAtlas/releases)**:
+
+| Package | Signing | Best For |
+| :--- | :--- | :--- |
+| **`CardAtlas-unsigned.ipa`** | Unsigned (no `_CodeSignature`) | Signing with your own certificate or preferred signing tool |
+| **`CardAtlas.ipa`** | Ad-hoc + App Group (`group.com.cardatlas.app`) | SideStore / AltStore (`worse_query` + `hotd0g` fallback) |
+| **`CardAtlas-hotd0g-only.ipa`** | Ad-hoc (no App Group) | `hotd0g` fallback only |
+| **`CardAtlas-trollstore.tipa`** | Ad-hoc (no-sandbox entitlements) | TrollStore direct file access |
+| `SHA256SUMS.txt` · `BUILD-INFO.txt` | — | Verification checksums and build metadata |
+
+> [!NOTE]
+> On **iOS 26+**, `worse_query` requires your signer to preserve an App Group entitlement. On **iOS 15–18** and **iOS 27.3 beta 2+**, CardAtlas automatically falls back to `hotd0g`.
+
+> [!TIP]
+> Automatic original-artwork backups are created before skinning a pass — you can inspect or restore them anytime from the **Wallet** tab.
 
 ## Build from Source
 
-Requirements: macOS with Xcode 26+ (or 27.2), Swift 6, and [XcodeGen](https://github.com/yonaskolb/XcodeGen).
+Requires **macOS**, **Xcode 26+** (or 27.2), **Swift 6**, and **[XcodeGen](https://github.com/yonaskolb/XcodeGen)**.
 
 ```bash
-# Generate the Xcode project from project.yml
+# Generate CardAtlas.xcodeproj from project.yml
 xcodegen generate --spec project.yml
 
-# Build and run unit + UI smoke tests on Simulator
+# Run unit & UI smoke tests on Simulator
 xcodebuild test \
   -project CardAtlas.xcodeproj \
   -scheme CardAtlas \
   -destination 'platform=iOS Simulator,name=iPhone 17' \
   -derivedDataPath build
 
-# Build all unsigned / ad-hoc sideloading IPAs into dist/
+# Package unsigned & sideloadable arm64 IPAs into dist/
 ./Scripts/build_ipa.sh
 
-# Optionally override marketing version / build number
+# Optionally override marketing version & build number
 CARDATLAS_MARKETING_VERSION=1.1.0 CARDATLAS_BUILD_NUMBER=2 ./Scripts/build_ipa.sh
 ```
 
-## Automated Releases (GitHub Actions)
+## Automated Releases
 
-[`.github/workflows/release.yml`](.github/workflows/release.yml) builds the Release `arm64` artifacts on `macos-latest` and publishes a GitHub Release automatically when you push a version tag:
+[`.github/workflows/release.yml`](.github/workflows/release.yml) runs on `macos-latest`, executes `./Scripts/build_ipa.sh`, and attaches `CardAtlas-unsigned.ipa` plus all sideloading variants and checksums to a new GitHub Release whenever a `v*` tag is pushed:
 
 ```bash
-git tag v1.1.0
+git tag -a v1.1.0 -m "CardAtlas v1.1.0"
 git push origin v1.1.0
 ```
 
-You can also trigger the workflow manually from the **Actions** tab via `workflow_dispatch` with an optional version string and `create_release` toggle.
+You can also launch a manual build or dry-run from **Actions → Release Unsigned IPA** (`workflow_dispatch`).
 
-## Project Structure
+<details>
+<summary><b>Project Structure</b></summary>
 
 ```text
 project.yml                         XcodeGen specification (.xcodeproj is generated)
@@ -83,7 +147,7 @@ CardAtlas/
   App/                              CardAtlasApp, AppModel, AppRouter (routes & deep links)
   Models/                           Card, Catalog, CardQuery
   Data/                             CatalogStore, SearchIndex, Persistence (SwiftData), UserDataStore
-  Services/                         Image pipeline, CardActions, and Services/Wallet/ skinning engine
+  Services/                         Image pipeline, CardActions, Services/Wallet/ skinning engine
   DesignSystem/                     Theme, soft blur modifiers, CardAspect, Motion, RemoteCardImage
   Features/                         Root, Home, Discover, Explore, Search, CardDetail, Wallet,
                                     Wander, Favorites, Author, Onboarding, Settings
@@ -91,10 +155,13 @@ CardAtlas/
 CardAtlasTests/                     Unit tests (Catalog, Search, Query, Cache, Motion, Wallet)
 CardAtlasUITests/                   UI smoke tests
 tools/                              Node.js / Python catalog crawling & build scripts
-docs/                               Design plan, findings, proposals, and screenshots
+docs/                               Design docs, screenshots, and README assets
 ```
 
-## Data Pipeline (`tools/`)
+</details>
+
+<details>
+<summary><b>Data Pipeline (<code>tools/</code>)</b></summary>
 
 ```bash
 node tools/crawl_catalog.mjs        # Cursor crawl across base partitions
@@ -103,9 +170,12 @@ node tools/build_catalog.mjs        # Normalize & validate -> CardAtlas/Resource
 node tools/download_images.mjs      # Optional local w640 image mirror (git-ignored)
 ```
 
-## Debug Deep Links
+</details>
 
-Launch with `-deeplink <url>` or open via `cardatlas://`:
+<details>
+<summary><b>Debug Deep Links (<code>cardatlas://</code>)</b></summary>
+
+Pass `-deeplink <url>` at launch or open directly via URL scheme:
 
 ```text
 cardatlas://explore
@@ -118,19 +188,27 @@ cardatlas://favorites?segment=albums
 cardatlas://card/<id>?mode=wallet&effect=holo&clean=1&sheet=original
 ```
 
-## Acknowledgements & Credits
+</details>
 
-This app embeds GPL-3.0-or-later code from **WQ Files** and is released under **GPL-3.0-or-later** — see [`LICENSE`](LICENSE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+## Acknowledgements
 
-- **[AirCard for iOS](https://github.com/missuo/aircard-ios)** by missuo — Wallet card detection, artwork writing, cache clearing, and backup restoration reference.
-- **[hotd0g](https://github.com/lostfnm/hotd0g)** by Simon Münch (lostfnm) — sandbox escape for iOS 15.0 to 27.3 (RC).
-- **[worse_query](https://github.com/forcequitOS/worse_query)** by Taj C (forcequit) — App Group token technique.
-- **[WQ Files](https://github.com/kolbicz/WQFiles)** by kolbicz — embedded sandbox-access layer (`Vendor/WQAccess/`).
-- **[SimLink](https://github.com/missuo/SimLink)** by missuo — iOS integration, app structure, and build pipeline reference.
-- Card metadata & artwork sources: [cardart.cc](https://cardart.cc/explore) and [Cardentify](https://cards.no2.ac/).
+CardAtlas embeds GPL-3.0-or-later code from **WQ Files** and is released under **GPL-3.0-or-later** — see [`LICENSE`](LICENSE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-## License & Disclaimer
+| Project | Author | Role |
+| :--- | :--- | :--- |
+| **[AirCard for iOS](https://github.com/missuo/aircard-ios)** | missuo | Wallet card detection, artwork writing, cache clearing & backup restoration reference |
+| **[hotd0g](https://github.com/lostfnm/hotd0g)** | Simon Münch (lostfnm) | Sandbox escape for iOS 15.0 – 27.3 (RC) |
+| **[worse_query](https://github.com/forcequitOS/worse_query)** | Taj C (forcequit) | App Group token technique |
+| **[WQ Files](https://github.com/kolbicz/WQFiles)** | kolbicz | Embedded sandbox-access layer (`Vendor/WQAccess/`) |
+| **[SimLink](https://github.com/missuo/SimLink)** | missuo | iOS integration, app structure & build pipeline reference |
+| **[cardart.cc](https://cardart.cc/explore)** · **[Cardentify](https://cards.no2.ac/)** | Community | Card metadata & artwork sources |
 
-CardAtlas is licensed under the **GNU General Public License v3.0 or later** ([`LICENSE`](LICENSE)).
+---
 
-All card artwork and trademarks remain the property of their respective issuers, creators, and upstream sources. Apple, iPhone, iOS, Apple Pay, and Apple Wallet are trademarks of Apple Inc. This project is not affiliated with or endorsed by Apple.
+<div align="center">
+
+Licensed under **[GPL-3.0-or-later](LICENSE)** · © 2026 CardAtlas
+
+<sub>All card artwork and trademarks belong to their respective issuers, creators, and upstream sources.<br/>Apple, iPhone, iOS, Apple Pay, and Apple Wallet are trademarks of Apple Inc. Not affiliated with or endorsed by Apple.</sub>
+
+</div>
